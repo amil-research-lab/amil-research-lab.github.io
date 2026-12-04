@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="g" cx="30%" cy="24%" r="85%">
+      <stop offset="0%" stop-color="#303030"/>
+      <stop offset="55%" stop-color="#242424"/>
+      <stop offset="100%" stop-color="#1C1C1C"/>
+    </radialGradient>
+    <pattern id="pixels" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="#FFFFFF" fill-opacity="0.04"/>
+      <rect x="4" y="4" width="4" height="4" fill="#FFFFFF" fill-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <rect width="512" height="512" fill="url(#pixels)"/>
+  <circle cx="256" cy="256" r="238" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="256" cy="256" r="206" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5" stroke-dasharray="3 12"/>
+  <circle cx="256" cy="185" r="66" fill="#FFFFFF" fill-opacity="0.85"/>
+  <path d="M120 400c0-82 62-126 136-126s136 44 136 126Z" fill="#FFFFFF" fill-opacity="0.85"/>
+  <text x="256" y="452" text-anchor="middle" font-family="DejaVu Sans" font-weight="bold"
+        font-size="15" letter-spacing="5" fill="#FFFFFF" fill-opacity="0.42">PROFILE PLACEHOLDER</text>
+</svg>

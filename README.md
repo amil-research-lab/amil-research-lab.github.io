@@ -8,7 +8,7 @@ The layout follows the AIRC site structure, restyled as a modern black-and-white
 
 - `index.html` — homepage
 - `about.html` — mission, vision, research focus, research culture
-- `team.html` — advisors, founders, senior mentors, research associates
+- `team.html` — advisors, founders, senior mentors, research assistants (three profile slots per section)
 
 Home, About and People are linked internally. All other links (research pages, publications, join/account, legal, personal websites) remain `#` placeholders by request.
 
@@ -28,8 +28,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 
 - **Hero visual** — `assets/images/hero.jpg` is a monochrome branded placeholder.
 - **Founder portraits** — `founder-riasad.png` and `founder-tanvir.png` are monogram placeholders. Replace with real portrait files at the same paths.
-- **Advising panel** — no advisor details were supplied, so the page states that profiles will be published later.
-- **Student researchers** — intentionally an open recruitment section with no profiles.
+- **Team profiles** — Advisors, Senior Mentors, and Research Assistants each have three placeholder profile cards. Founders keeps the two named founders plus one reserved founder slot. Replace `profile-placeholder.png` and the card labels when real details are available.
 - **Emails** — `hello@amirc.org` on the contact strip, `riasad.alvi@amirc.org`, and `tanvir.ahmed@amirc.org` on the team page are placeholders. If you change the contact email, update both the displayed text and the copy button constant in `assets/js/main.js`.
 - **Links** — all links not connected to the three finished pages are placeholders. Placeholder links do not jump to the top and close open menus.
 
@@ -73,6 +72,7 @@ assets/
     logo.png
     logo-mark.png
     favicon-circle.png
+    profile-placeholder.png
     hero.jpg
     founder-riasad.png
     founder-tanvir.png
@@ -81,6 +81,7 @@ assets/
       hero.svg
       founder-riasad.svg
       founder-tanvir.svg
+      profile-placeholder.svg
 ```
 
 
@@ -90,7 +91,8 @@ This folder is a Git repository. Tagged restore points:
 
 - `v1-rectangular-favicon` — state before the circular tab icon
 - `v2-circular-favicon` — circular tab icon
-- `v3-team-hierarchy` — team page ordered as Advisors, Founders, Senior Mentors, Research Associates
+- `v3-team-hierarchy` — hierarchy checkpoint before the Research Assistants rename
+- `v4-team-placeholders` — three profile slots per section and the Research Assistants naming
 
 Useful commands:
 
