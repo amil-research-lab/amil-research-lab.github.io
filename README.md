@@ -40,7 +40,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 - The supplied logo (`assets/images/source/logo-original.jpeg`) was converted into transparent white assets for the dark header and contact strip:
   - `assets/images/logo.png` — full horizontal logo
   - `assets/images/logo-mark.png` — emblem only
-  - `assets/images/favicon.png` — black/white favicon
+  - `assets/images/favicon-circle.png` — circular ash/white favicon with a transparent background
 - Inter is served locally from `assets/fonts/` under the SIL Open Font License. The license is included.
 
 ## Design and QA
@@ -72,7 +72,7 @@ assets/
   images/
     logo.png
     logo-mark.png
-    favicon.png
+    favicon-circle.png
     hero.jpg
     founder-riasad.png
     founder-tanvir.png
@@ -82,3 +82,23 @@ assets/
       founder-riasad.svg
       founder-tanvir.svg
 ```
+
+
+## Version control
+
+This folder is a Git repository. Tagged restore points:
+
+- `v1-rectangular-favicon` — state before the circular tab icon
+- `v2-circular-favicon` — current state with the circular icon
+
+Useful commands:
+
+```bash
+git log --oneline --decorate     # see history and tags
+git diff                         # review uncommitted changes
+git revert HEAD                  # safely undo the latest commit
+git reset --hard v1-rectangular-favicon   # full rollback (discards newer changes)
+git checkout v1-rectangular-favicon       # inspect the old version; use git switch - to return
+```
+
+`git reset --hard` discards later work, so use it only when you intend to go back completely.
