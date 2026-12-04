@@ -1325,7 +1325,7 @@ footer {
 }
 
 .contact-email.is-shuttering .email-shutter-pane {
-    animation: email-shutter-cycle 800ms cubic-bezier(0.65, 0, 0.35, 1) both;
+    animation: email-shutter-cycle 1600ms cubic-bezier(0.65, 0, 0.35, 1) both;
 }
 
 .email-shutter-mark {
@@ -1333,9 +1333,9 @@ footer {
     left: 50%;
     top: 50%;
     z-index: 2;
-    width: 24px;
-    height: 24px;
-    margin: -12px 0 0 -12px;
+    width: 28px;
+    height: 28px;
+    margin: -14px 0 0 -14px;
     display: grid;
     place-items: center;
     border: 1px solid rgba(255, 255, 255, 0.62);
@@ -1346,12 +1346,12 @@ footer {
 }
 
 .email-shutter-mark svg {
-    width: 12px;
-    height: 12px;
+    width: 14px;
+    height: 14px;
 }
 
 .contact-email.is-shuttering .email-shutter-mark {
-    animation: email-shutter-mark 800ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation: email-shutter-mark 1600ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
 @keyframes email-shutter-cycle {
@@ -1378,13 +1378,13 @@ footer {
         opacity: 0;
         transform: scale(0.8);
     }
-    40%, 56% {
+    36%, 64% {
         opacity: 1;
         transform: scale(1);
     }
-    68%, 100% {
+    74%, 100% {
         opacity: 0;
-        transform: scale(1.05);
+        transform: scale(1.06);
     }
 }
 

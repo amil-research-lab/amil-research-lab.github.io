@@ -119,6 +119,7 @@ This folder is a Git repository. Tagged restore points:
 - `v10-recruitment-flow` — join page, registration and application flow
 - `v11-official-email` — official Gmail contact address applied site-wide
 - `v12-email-box-shutter` — local camera-shutter animation in the Gmail box
+- `v13-slower-shutter` — shutter slowed to 1.6 seconds for visibility
 
 Useful commands:
 
