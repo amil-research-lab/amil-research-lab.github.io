@@ -38,7 +38,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 - **Hero visual** — `assets/images/hero.jpg` is a monochrome branded placeholder.
 - **Founder portraits** — `founder-riasad.png` and `founder-tanvir.png` are monogram placeholders. Replace with real portrait files at the same paths.
 - **Team profiles** — Advisors, Senior Research Fellows, and Research Assistants each have three placeholder profile cards. Founders shows only the two named founders. Replace `profile-placeholder.png` and the card labels when real details are available.
-- **Emails** — `hello@amirc.org` on the contact strip, `riasad.alvi@amirc.org`, and `tanvir.ahmed@amirc.org` on the team page are placeholders. If you change the contact email, update both the displayed text and the copy button constant in `assets/js/main.js`.
+- **Email** — the official contact address is **amirc.research@gmail.com**. It is used in the contact strips, footer contact links, founder cards and the copy-email button. If it changes, update the displayed links and the copy constant in `assets/js/main.js`.
 - **Links** — research, publication, login/dashboard, legal and personal links remain placeholders. Placeholder links do not jump to the top and close open menus.
 - **Recruitment data** — this is a client-side preview, not a production account system. No password is stored, no data is sent to a server, and the CV is not uploaded; only the applicant name, email and application field values are stored in `localStorage` (with the CV filename/size). A database and authentication backend are still required for real applications.
 - **Applicant login / dashboard** — not built yet; the related buttons remain placeholders.
@@ -117,6 +117,7 @@ This folder is a Git repository. Tagged restore points:
 - `v8-senior-research-fellows` — Senior Mentors renamed to Senior Research Fellows
 - `v9-founders-cards` — founders presented in the same card style as other team profiles
 - `v10-recruitment-flow` — join page, registration and application flow
+- `v11-official-email` — official Gmail contact address applied site-wide
 
 Useful commands:
 

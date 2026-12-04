@@ -12,7 +12,7 @@ const copyMessage = document.getElementById("copyMessage");
 
 if (copyButton && copyMessage) {
     copyButton.addEventListener("click", async () => {
-        const email = "hello@amirc.org";
+        const email = "amirc.research@gmail.com";
 
         try {
             await navigator.clipboard.writeText(email);
