@@ -105,6 +105,40 @@ assets/
 ```
 
 
+## Publish on GitHub Pages
+
+Use a **public** repository named exactly `amirc-lab.github.io` under the `amirc-lab` organization. That makes the organization site available at:
+
+**https://amirc-lab.github.io/**
+
+1. On GitHub, create the repository `amirc-lab/amirc-lab.github.io` (public) **without** a README, .gitignore, or license.
+2. From this folder, connect the local history and push:
+
+```bash
+cd /home/alvi/Music/amirc-website
+git remote add origin https://github.com/amirc-lab/amirc-lab.github.io.git
+git push -u origin main
+git push origin --tags
+```
+
+If prompted for a password, use a GitHub personal access token with repository contents read/write access, not the account password.
+
+3. In the repository, go to **Settings → Pages**.
+4. Set **Source** to **Deploy from a branch**, branch **main**, folder **/ (root)**, then save.
+5. Wait for GitHub to publish, then open **https://amirc-lab.github.io/**.
+6. In the repository's **About** panel, set the website to **https://amirc-lab.github.io/**.
+
+The `.nojekyll` file in this repository disables Jekyll processing, which is appropriate for this static site. Future updates only need:
+
+```bash
+git add -A
+git commit -m "Describe the change"
+git push
+```
+
+Note: the registration/application flow stores data only in the visitor's browser. Add a real backend and authentication before using it to collect live applications. A custom domain can be attached later under Settings → Pages → Custom domain.
+
+
 ## Version control
 
 This folder is a Git repository. Tagged restore points:
@@ -125,6 +159,7 @@ This folder is a Git repository. Tagged restore points:
 - `v14-founder-titles` — founder role labels updated to Co-Founder & Research Director
 - `v15-founder-titles-split` — Tanvir set as Co-Founder & Executive Director
 - `v16-github-profile-icon` — circular organization avatar exported as a standalone PNG
+- `v17-deploy-ready` — GitHub Pages deployment notes and .nojekyll
 
 Useful commands:
 
