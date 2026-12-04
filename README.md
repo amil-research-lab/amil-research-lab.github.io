@@ -94,6 +94,7 @@ This folder is a Git repository. Tagged restore points:
 - `v3-team-hierarchy` — hierarchy checkpoint before the Research Assistants rename
 - `v4-team-placeholders` — three profile slots per section and the Research Assistants naming
 - `v5-founders-two` — founders section reduced to the two named founders
+- `v6-clean-team-headings` — small section eyebrow labels removed from the team page
 
 Useful commands:
 
