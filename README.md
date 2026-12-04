@@ -51,6 +51,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
   - `assets/images/logo-amirc.png` — full horizontal logo
   - `assets/images/logo-mark.png` — emblem only
   - `assets/images/favicon-circle.png` — circular ash/white favicon with a transparent background
+  - `assets/images/github-profile-icon.png` — 512 × 512 PNG copy of the circular logo for the GitHub organization avatar
 - Inter is served locally from `assets/fonts/` under the SIL Open Font License. The license is included.
 
 ## Design and QA
@@ -90,6 +91,7 @@ assets/
     logo-amirc.png
     logo-mark.png
     favicon-circle.png
+    github-profile-icon.png
     profile-placeholder.png
     hero.jpg
     founder-riasad.png
@@ -122,6 +124,7 @@ This folder is a Git repository. Tagged restore points:
 - `v13-slower-shutter` — shutter slowed to 1.6 seconds for visibility
 - `v14-founder-titles` — founder role labels updated to Co-Founder & Research Director
 - `v15-founder-titles-split` — Tanvir set as Co-Founder & Executive Director
+- `v16-github-profile-icon` — circular organization avatar exported as a standalone PNG
 
 Useful commands:
 
