@@ -1,6 +1,6 @@
 # AMIRC Website
 
-Website for the **Applied Machine Intelligence and Research Center (AMIRC)**.
+Website for the **Applied Machine Intelligence Research Center (AMIRC)**.
 
 The layout follows the AIRC site structure, restyled as a modern black-and-white research center. The copy has been adapted for AMIRC, with the about page rewritten in a distinct, formal voice.
 
@@ -34,10 +34,10 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 
 ## Brand
 
-- Lab name: **Applied Machine Intelligence and Research Center** (**AMIRC**)
+- Lab name: **Applied Machine Intelligence Research Center** (**AMIRC**)
 - Founders: **Riasad Alvi** and **Sheikh Tanvir Ahmed**
 - The supplied logo (`assets/images/source/logo-original.jpeg`) was converted into transparent white assets for the dark header and contact strip:
-  - `assets/images/logo.png` — full horizontal logo
+  - `assets/images/logo-amirc.png` — full horizontal logo
   - `assets/images/logo-mark.png` — emblem only
   - `assets/images/favicon-circle.png` — circular ash/white favicon with a transparent background
 - Inter is served locally from `assets/fonts/` under the SIL Open Font License. The license is included.
@@ -69,7 +69,7 @@ assets/
     inter-latin-wght-normal.woff2
     LICENSE-Inter.txt
   images/
-    logo.png
+    logo-amirc.png
     logo-mark.png
     favicon-circle.png
     profile-placeholder.png
@@ -95,6 +95,7 @@ This folder is a Git repository. Tagged restore points:
 - `v4-team-placeholders` — three profile slots per section and the Research Assistants naming
 - `v5-founders-two` — founders section reduced to the two named founders
 - `v6-clean-team-headings` — small section eyebrow labels removed from the team page
+- `v7-name-logo` — shorter center name and updated logo
 
 Useful commands:
 
