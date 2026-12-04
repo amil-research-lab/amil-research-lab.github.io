@@ -97,6 +97,7 @@ This folder is a Git repository. Tagged restore points:
 - `v6-clean-team-headings` — small section eyebrow labels removed from the team page
 - `v7-name-logo` — shorter center name and updated logo
 - `v8-senior-research-fellows` — Senior Mentors renamed to Senior Research Fellows
+- `v9-founders-cards` — founders presented in the same card style as other team profiles
 
 Useful commands:
 
