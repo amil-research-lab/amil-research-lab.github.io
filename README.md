@@ -8,7 +8,7 @@ The layout follows the AIRC site structure, restyled as a modern black-and-white
 
 - `index.html` — homepage
 - `about.html` — mission, vision, research focus, research culture
-- `team.html` — founders, advising panel placeholder, student researchers
+- `team.html` — advisors, founders, senior mentors, research associates
 
 Home, About and People are linked internally. All other links (research pages, publications, join/account, legal, personal websites) remain `#` placeholders by request.
 
@@ -89,7 +89,8 @@ assets/
 This folder is a Git repository. Tagged restore points:
 
 - `v1-rectangular-favicon` — state before the circular tab icon
-- `v2-circular-favicon` — current state with the circular icon
+- `v2-circular-favicon` — circular tab icon
+- `v3-team-hierarchy` — team page ordered as Advisors, Founders, Senior Mentors, Research Associates
 
 Useful commands:
 
