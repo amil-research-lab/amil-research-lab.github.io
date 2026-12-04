@@ -8,7 +8,7 @@ The layout follows the AIRC site structure, restyled as a modern black-and-white
 
 - `index.html` — homepage
 - `about.html` — mission, vision, research focus, research culture
-- `team.html` — advisors, founders, senior mentors, research assistants
+- `team.html` — advisors, founders, senior research fellows, research assistants
 
 Home, About and People are linked internally. All other links (research pages, publications, join/account, legal, personal websites) remain `#` placeholders by request.
 
@@ -28,7 +28,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 
 - **Hero visual** — `assets/images/hero.jpg` is a monochrome branded placeholder.
 - **Founder portraits** — `founder-riasad.png` and `founder-tanvir.png` are monogram placeholders. Replace with real portrait files at the same paths.
-- **Team profiles** — Advisors, Senior Mentors, and Research Assistants each have three placeholder profile cards. Founders shows only the two named founders. Replace `profile-placeholder.png` and the card labels when real details are available.
+- **Team profiles** — Advisors, Senior Research Fellows, and Research Assistants each have three placeholder profile cards. Founders shows only the two named founders. Replace `profile-placeholder.png` and the card labels when real details are available.
 - **Emails** — `hello@amirc.org` on the contact strip, `riasad.alvi@amirc.org`, and `tanvir.ahmed@amirc.org` on the team page are placeholders. If you change the contact email, update both the displayed text and the copy button constant in `assets/js/main.js`.
 - **Links** — all links not connected to the three finished pages are placeholders. Placeholder links do not jump to the top and close open menus.
 
@@ -96,6 +96,7 @@ This folder is a Git repository. Tagged restore points:
 - `v5-founders-two` — founders section reduced to the two named founders
 - `v6-clean-team-headings` — small section eyebrow labels removed from the team page
 - `v7-name-logo` — shorter center name and updated logo
+- `v8-senior-research-fellows` — Senior Mentors renamed to Senior Research Fellows
 
 Useful commands:
 
