@@ -60,7 +60,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 - The header is full-bleed on desktop so the logo sits at the left page edge and navigation at the right; it aligns to the content grid on mobile.
 - Reviewed and tested at 320, 360, 390, 768, 1024, 1280, 1440 and 1920 px with no horizontal overflow.
 - No missing assets, console errors or external requests.
-- Desktop dropdowns, mobile menu, hover states, keyboard focus, and copy-email feedback tested.
+- Desktop dropdowns, mobile menu, hover states, keyboard focus, and copy-email feedback tested. The copy action triggers a short camera-shutter animation inside the email box and respects reduced-motion settings.
 - Registration validation tested for malformed email, placeholder domain, mismatched email, short password and successful submission; the flow was tested on both HTTP and `file://`. The application guard, prefill, CV checks and local submission were tested.
 - Adversarial reviews caught and fixed: an invisible nav CTA, invisible mobile-menu labels, header wrapping at 1024 px, low-contrast small labels, and missing focus outlines on dark panels.
 
@@ -118,6 +118,7 @@ This folder is a Git repository. Tagged restore points:
 - `v9-founders-cards` — founders presented in the same card style as other team profiles
 - `v10-recruitment-flow` — join page, registration and application flow
 - `v11-official-email` — official Gmail contact address applied site-wide
+- `v12-email-box-shutter` — local camera-shutter animation in the Gmail box
 
 Useful commands:
 
