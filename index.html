@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#262626">
+
+    <title>Applied Machine Intelligence and Research Center | AMIRC</title>
+    <meta name="description"
+        content="The Applied Machine Intelligence and Research Center (AMIRC) is an independent research center focused on machine intelligence, scientific exploration, and collaborative research.">
+
+    <link rel="icon" type="image/png" href="./assets/images/favicon.png">
+
+    <!-- DaisyUI and Tailwind CSS (vendored so the page works offline) -->
+    <link href="./assets/css/daisyui.css" rel="stylesheet">
+    <script src="./assets/js/tailwind.js"></script>
+
+    <!-- Shared AMIRC stylesheet -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body class="overflow-x-hidden">
+
+    <!-- Header and navigation -->
+    <header class="site-header text-white">
+        <div class="amirc-container header-shell">
+            <div class="navbar !min-h-[72px] !bg-transparent !border-0 !shadow-none px-0">
+
+                <div class="navbar-start">
+                    <a href="./index.html" class="site-brand" aria-label="AMIRC home">
+                        <img src="./assets/images/logo.png"
+                            alt="AMIRC — Applied Machine Intelligence and Research Center" width="1640" height="408"
+                            class="h-10 w-auto sm:h-12">
+                    </a>
+                </div>
+
+                <!-- Desktop navigation -->
+                <nav class="navbar-end hidden lg:flex" aria-label="Main navigation">
+                    <ul class="menu menu-horizontal items-center gap-1">
+                        <li><a href="./index.html" aria-current="page">Home</a></li>
+                        <li><a href="./about.html">About</a></li>
+                        <li><a href="./team.html">People</a></li>
+
+                        <li>
+                            <details>
+                                <summary>Research</summary>
+                                <ul class="dropdown-content nav-dropdown z-30">
+                                    <li><a href="#">Machine Intelligence</a></li>
+                                    <li><a href="#">Computer Vision</a></li>
+                                </ul>
+                            </details>
+                        </li>
+
+                        <li>
+                            <details>
+                                <summary>Publications</summary>
+                                <ul class="dropdown-content nav-dropdown z-30">
+                                    <li><a href="#">Journals</a></li>
+                                    <li><a href="#">Conferences</a></li>
+                                </ul>
+                            </details>
+                        </li>
+                        <li>
+                            <a href="#" class="nav-cta ml-2">Join AMIRC</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Mobile navigation -->
+                <div class="navbar-end lg:hidden">
+                    <div class="dropdown dropdown-end">
+                        <button type="button" tabindex="0" class="btn btn-ghost text-white hover:bg-white/10"
+                            aria-label="Open navigation menu">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
+                        </button>
+
+                        <ul tabindex="0" class="menu dropdown-content nav-mobile-menu z-50">
+                            <li><a href="./index.html" aria-current="page">Home</a></li>
+                            <li><a href="./about.html">About AMIRC</a></li>
+                            <li><a href="./team.html">People</a></li>
+                            <li><a href="#">Machine Intelligence</a></li>
+                            <li><a href="#">Computer Vision</a></li>
+                            <li><a href="#">Journals</a></li>
+                            <li><a href="#">Conferences</a></li>
+                            <li class="mt-2"><a href="#" class="font-semibold">Join AMIRC</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="amirc-bg-light py-16 md:py-24">
+            <div class="amirc-container">
+                <div class="flex flex-col items-center gap-12 md:flex-row">
+                    <div class="w-full flex-1">
+                        <p class="eyebrow amirc-text-primary mb-5">
+                            Independent Research Center
+                        </p>
+
+                        <h1 class="text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-neutral-900 md:text-5xl lg:text-6xl">
+                            Independent Research.
+                            <span class="amirc-text-accent">Intelligent Solutions.</span>
+                        </h1>
+
+                        <p class="mt-7 text-lg leading-relaxed text-neutral-600">
+                            The Applied Machine Intelligence and Research Center (AMIRC) is an independent research
+                            center focused on advancing machine intelligence through scientific exploration,
+                            collaboration, and innovation.
+                        </p>
+
+                        <p class="mt-4 leading-relaxed text-neutral-600">
+                            We aim to develop efficient, reliable, and impactful AI systems while creating
+                            opportunities for aspiring researchers.
+                        </p>
+
+                        <div class="mt-8 flex flex-wrap gap-4">
+                            <a href="#" class="btn btn-primary px-7">Explore Research</a>
+                            <a href="./about.html" class="btn btn-outline px-7">About AMIRC</a>
+                        </div>
+                    </div>
+
+                    <div class="w-full flex-1">
+                        <img src="./assets/images/hero.jpg" alt="Monochrome AMIRC research visual placeholder" width="2000" height="1380"
+                            class="w-full rounded-xl border border-neutral-200 object-cover shadow-sm"
+                            fetchpriority="high">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About AMIRC -->
+        <section class="amirc-bg-surface py-16 md:py-20">
+            <div class="amirc-container">
+                <div class="grid items-center gap-10 md:grid-cols-2 md:gap-12">
+                    <div>
+                        <p class="eyebrow amirc-text-primary mb-3">About AMIRC</p>
+                        <h2 class="text-3xl font-bold text-neutral-900 md:text-4xl">
+                            Exploring Machine Intelligence Through Scientific Research
+                        </h2>
+                    </div>
+
+                    <div>
+                        <p class="leading-relaxed text-neutral-600">
+                            AMIRC provides an independent environment for scientific inquiry and collaborative
+                            research in machine intelligence. We encourage aspiring researchers to explore ideas,
+                            investigate challenging problems, and develop their research capabilities.
+                        </p>
+                        <a href="./about.html"
+                            class="amirc-text-primary mt-6 inline-flex items-center gap-2 font-semibold hover:underline">
+                            Learn More About AMIRC <span aria-hidden="true">&rarr;</span>
+                        </a>
+
+                        <div class="mt-8 border-t border-neutral-200 pt-5">
+                            <p class="text-[0.68rem] font-bold uppercase tracking-[0.2em] text-neutral-500">
+                                Founders
+                            </p>
+                            <p class="mt-2 text-sm font-semibold text-neutral-900">
+                                Riasad Alvi <span class="font-normal text-neutral-500">&amp;</span> Sheikh Tanvir Ahmed
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research areas -->
+        <section class="amirc-bg-light py-16 md:py-20">
+            <div class="amirc-container">
+                <div class="mx-auto mb-12 max-w-3xl text-center">
+                    <p class="eyebrow amirc-text-primary mb-3">What We Explore</p>
+                    <h2 class="text-3xl font-bold text-neutral-900 md:text-4xl">Research Areas</h2>
+                    <p class="mt-5 leading-relaxed text-neutral-600">
+                        Our research explores different areas of machine intelligence, with an emphasis on
+                        developing effective methods and addressing practical scientific challenges.
+                    </p>
+                </div>
+
+                <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                    <article class="amirc-card flex flex-col p-7">
+                        <h3 class="text-xl font-bold">Machine Learning</h3>
+                        <p class="mt-3 flex-1 text-neutral-600">
+                            Exploring learning algorithms, representation learning, and methods for effective model
+                            development.
+                        </p>
+                        <a href="#" class="amirc-text-primary mt-6 font-semibold hover:underline">Explore
+                            Research &rarr;</a>
+                    </article>
+
+                    <article class="amirc-card flex flex-col p-7">
+                        <h3 class="text-xl font-bold">Deep Learning</h3>
+                        <p class="mt-3 flex-1 text-neutral-600">
+                            Investigating neural network architectures, learning strategies, and reliable model
+                            development.
+                        </p>
+                        <a href="#" class="amirc-text-primary mt-6 font-semibold hover:underline">Explore
+                            Research &rarr;</a>
+                    </article>
+
+                    <article class="amirc-card flex flex-col p-7">
+                        <h3 class="text-xl font-bold">Computer Vision</h3>
+                        <p class="mt-3 flex-1 text-neutral-600">
+                            Studying visual understanding, image analysis, and intelligent perception systems.
+                        </p>
+                        <a href="#" class="amirc-text-primary mt-6 font-semibold hover:underline">Explore
+                            Research &rarr;</a>
+                    </article>
+
+                    <article class="amirc-card flex flex-col p-7">
+                        <h3 class="text-xl font-bold">Medical AI</h3>
+                        <p class="mt-3 flex-1 text-neutral-600">
+                            Exploring AI methods for medical imaging, healthcare data analysis, and related scientific
+                            applications.
+                        </p>
+                        <a href="#" class="amirc-text-primary mt-6 font-semibold hover:underline">Explore
+                            Research &rarr;</a>
+                    </article>
+
+                    <article class="amirc-card flex flex-col p-7">
+                        <h3 class="text-xl font-bold">Efficient AI</h3>
+                        <p class="mt-3 flex-1 text-neutral-600">
+                            Developing computationally efficient approaches that work under practical resource
+                            constraints.
+                        </p>
+                        <a href="#" class="amirc-text-primary mt-6 font-semibold hover:underline">Explore
+                            Research &rarr;</a>
+                    </article>
+
+                    <article class="amirc-card flex flex-col p-7">
+                        <h3 class="text-xl font-bold">Emerging AI Applications</h3>
+                        <p class="mt-3 flex-1 text-neutral-600">
+                            Exploring new research directions and applications across scientific and technical domains.
+                        </p>
+                        <a href="#" class="amirc-text-primary mt-6 font-semibold hover:underline">Explore
+                            Research &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Join AMIRC call to action -->
+        <section class="amirc-bg-light py-16 md:py-20">
+            <div class="amirc-container">
+                <div class="cta-panel px-7 py-12 text-center md:px-14 md:py-16">
+                    <p class="eyebrow mb-4 text-white/60">Become Part of AMIRC</p>
+                    <h2 class="text-3xl font-bold text-white md:text-4xl">Interested in AI Research?</h2>
+                    <p class="mx-auto mt-5 max-w-2xl leading-relaxed text-white/70">
+                        We welcome aspiring researchers who are interested in scientific exploration,
+                        collaborative learning, and developing meaningful AI solutions.
+                    </p>
+                    <a href="#"
+                        class="btn mt-8 border-white bg-white px-8 !text-[#171717] hover:!border-neutral-200 hover:!bg-neutral-200">
+                        Explore Opportunities
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="amirc-bg-primary py-12 text-white">
+            <div class="amirc-container">
+                <div class="flex flex-col items-center justify-between gap-7 md:flex-row">
+                    <div class="flex items-center gap-5">
+                        <img src="./assets/images/logo-mark.png" alt="AMIRC emblem" width="432" height="432" class="h-14 w-14 object-contain">
+                        <div>
+                            <h2 class="text-xl font-bold text-white">Contact AMIRC</h2>
+                            <p class="mt-1 text-white/75">Applied Machine Intelligence and Research Center</p>
+                            <p class="text-sm text-white/50">Independent Research Center</p>
+                        </div>
+                    </div>
+
+                    <div class="flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row">
+                        <a href="#"
+                            class="rounded-lg border border-white/40 px-5 py-3 text-white hover:bg-white/10 hover:!text-white">
+                            hello@amirc.org
+                        </a>
+                        <button id="copyEmailButton" type="button"
+                            class="btn border-white bg-white !text-[#171717] hover:border-neutral-200 hover:bg-neutral-200">
+                            Copy Email
+                        </button>
+                    </div>
+                </div>
+                <p id="copyMessage" class="mt-3 hidden text-right text-sm text-white" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="amirc-footer">
+        <div class="amirc-container">
+            <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+                <div class="col-span-2">
+                    <h2 class="text-xl font-bold text-white">Applied Machine Intelligence and Research Center</h2>
+                    <p class="mt-3 max-w-md text-sm leading-relaxed text-neutral-400">
+                        An independent research center advancing machine intelligence through scientific
+                        exploration and collaborative research.
+                    </p>
+                    <p class="mt-3 text-sm">
+                        <a href="#" class="text-neutral-400 hover:underline">Privacy Policy</a>
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="mb-4 font-semibold text-white">Explore</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="./about.html">About AMIRC</a></li>
+                        <li><a href="./team.html">People</a></li>
+                        <li><a href="#">Research</a></li>
+                        <li><a href="#">Publications</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="mb-4 font-semibold text-white">Get Involved</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#">Join AMIRC</a></li>
+                        <li><a href="#">Create Account</a></li>
+                        <li><a href="#">Applicant Login</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-10 border-t border-white/10 pt-6 text-center">
+                <p class="text-sm text-neutral-400">
+                    &copy; <span id="currentYear"></span> Applied Machine Intelligence and Research Center. All rights
+                    reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+
+</body>
+
+</html>

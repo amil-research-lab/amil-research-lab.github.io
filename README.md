@@ -1,0 +1,84 @@
+# AMIRC Website
+
+Website for the **Applied Machine Intelligence and Research Center (AMIRC)**.
+
+The layout follows the AIRC site structure, restyled as a modern black-and-white research center. The copy has been adapted for AMIRC, with the about page rewritten in a distinct, formal voice.
+
+## Pages
+
+- `index.html` — homepage
+- `about.html` — mission, vision, research focus, research culture
+- `team.html` — founders, advising panel placeholder, student researchers
+
+Home, About and People are linked internally. All other links (research pages, publications, join/account, legal, personal websites) remain `#` placeholders by request.
+
+## Run
+
+Open `index.html` directly in a browser, or serve the folder:
+
+```bash
+cd /home/alvi/Music/amirc-website
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime, the Inter font and all images are local.
+
+## Placeholders
+
+- **Hero visual** — `assets/images/hero.jpg` is a monochrome branded placeholder.
+- **Founder portraits** — `founder-riasad.png` and `founder-tanvir.png` are monogram placeholders. Replace with real portrait files at the same paths.
+- **Advising panel** — no advisor details were supplied, so the page states that profiles will be published later.
+- **Student researchers** — intentionally an open recruitment section with no profiles.
+- **Emails** — `hello@amirc.org` on the contact strip, `riasad.alvi@amirc.org`, and `tanvir.ahmed@amirc.org` on the team page are placeholders. If you change the contact email, update both the displayed text and the copy button constant in `assets/js/main.js`.
+- **Links** — all links not connected to the three finished pages are placeholders. Placeholder links do not jump to the top and close open menus.
+
+## Brand
+
+- Lab name: **Applied Machine Intelligence and Research Center** (**AMIRC**)
+- Founders: **Riasad Alvi** and **Sheikh Tanvir Ahmed**
+- The supplied logo (`assets/images/source/logo-original.jpeg`) was converted into transparent white assets for the dark header and contact strip:
+  - `assets/images/logo.png` — full horizontal logo
+  - `assets/images/logo-mark.png` — emblem only
+  - `assets/images/favicon.png` — black/white favicon
+- Inter is served locally from `assets/fonts/` under the SIL Open Font License. The license is included.
+
+## Design and QA
+
+- Ash palette: `#262626` header, `#2A2A2A` panels/buttons, `#1F1F1F` footer, `#F3F3F3` page, `#FCFCFC` section surfaces, white cards.
+- Very subtle 8 px checker/pixel texture on dark surfaces, with a tiny pixel marker beside section eyebrows. The hero visual and founder avatars use the same motif.
+- The header is full-bleed on desktop so the logo sits at the left page edge and navigation at the right; it aligns to the content grid on mobile.
+- Reviewed and tested at 320, 360, 390, 768, 1024, 1280, 1440 and 1920 px with no horizontal overflow.
+- No missing assets, console errors or external requests.
+- Desktop dropdowns, mobile menu, hover states, keyboard focus, and copy-email feedback tested.
+- Adversarial reviews caught and fixed: an invisible nav CTA, invisible mobile-menu labels, header wrapping at 1024 px, low-contrast small labels, and missing focus outlines on dark panels.
+
+## Structure
+
+```
+index.html
+about.html
+team.html
+assets/
+  css/
+    daisyui.css
+    style.css
+  js/
+    tailwind.js
+    main.js
+  fonts/
+    inter-latin-wght-normal.woff2
+    LICENSE-Inter.txt
+  images/
+    logo.png
+    logo-mark.png
+    favicon.png
+    hero.jpg
+    founder-riasad.png
+    founder-tanvir.png
+    source/
+      logo-original.jpeg
+      hero.svg
+      founder-riasad.svg
+      founder-tanvir.svg
+```
