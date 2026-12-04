@@ -121,6 +121,7 @@ This folder is a Git repository. Tagged restore points:
 - `v12-email-box-shutter` — local camera-shutter animation in the Gmail box
 - `v13-slower-shutter` — shutter slowed to 1.6 seconds for visibility
 - `v14-founder-titles` — founder role labels updated to Co-Founder & Research Director
+- `v15-founder-titles-split` — Tanvir set as Co-Founder & Executive Director
 
 Useful commands:
 
