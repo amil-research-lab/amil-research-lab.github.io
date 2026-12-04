@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#262626">
+
+    <title>Research Application | Applied Machine Intelligence Research Center</title>
+    <meta name="description"
+        content="Research Assistant application form for the Applied Machine Intelligence Research Center (AMIRC).">
+
+    <link rel="icon" type="image/png" sizes="512x512" href="./assets/images/favicon-circle.png">
+
+    <link href="./assets/css/daisyui.css" rel="stylesheet">
+    <script src="./assets/js/tailwind.js"></script>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body class="application-page overflow-x-hidden">
+
+    <header class="application-header">
+        <div class="amirc-container">
+            <div class="application-header-bar">
+                <a href="./index.html" class="site-brand" aria-label="AMIRC home">
+                    <img src="./assets/images/logo-amirc.png"
+                        alt="AMIRC — Applied Machine Intelligence Research Center" width="1639" height="417">
+                </a>
+                <a href="#" class="applicant-header-button">Applicant Dashboard</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="application-intro">
+            <div class="amirc-container">
+                <p class="eyebrow amirc-text-primary mb-3">Recruitment</p>
+                <h1>Research Application</h1>
+                <p>
+                    Complete the form below to apply for the research opportunity. Please provide accurate
+                    information and upload your CV.
+                </p>
+            </div>
+        </section>
+
+        <div class="application-main">
+            <div class="application-container">
+                <section class="position-card" aria-labelledby="positionTitle">
+                    <p class="position-label">Selected Position</p>
+                    <h2 id="positionTitle">Research Assistant (Machine Intelligence)</h2>
+                    <p class="position-subtitle">Applied Machine Intelligence Research Center</p>
+                    <p class="position-note">Please complete the form and submit your application.</p>
+                </section>
+
+                <form id="applicationForm" class="application-card">
+                    <!-- 1. Personal Information -->
+                    <section class="form-section">
+                        <h2 class="form-section-title">1. Personal Information</h2>
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label class="label" for="applicantName">Full Name <span class="req">*</span></label>
+                                <input id="applicantName" name="fullName" type="text" class="input"
+                                    autocomplete="name" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="applicantEmail">Email Address <span class="req">*</span></label>
+                                <input id="applicantEmail" name="email" type="email" class="input readonly-input"
+                                    autocomplete="email" readonly required>
+                                <p class="form-help">Linked to your account.</p>
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="phone">Phone Number <span class="req">*</span></label>
+                                <input id="phone" name="phone" type="tel" class="input" autocomplete="tel" required>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 2. Academic Information -->
+                    <section class="form-section">
+                        <h2 class="form-section-title">2. Academic Information</h2>
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label class="label" for="institution">University / Institution <span
+                                        class="req">*</span></label>
+                                <input id="institution" name="institution" type="text" class="input" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="department">Department <span class="req">*</span></label>
+                                <input id="department" name="department" type="text" class="input" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="degreeLevel">Degree Level <span class="req">*</span></label>
+                                <select id="degreeLevel" name="degreeLevel" class="select" required>
+                                    <option value="" disabled selected>Select degree level</option>
+                                    <option value="bachelors">Bachelor's</option>
+                                    <option value="masters">Master's</option>
+                                    <option value="phd">PhD</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="yearSemester">Current Year / Semester <span
+                                        class="req">*</span></label>
+                                <input id="yearSemester" name="yearSemester" type="text" class="input"
+                                    placeholder="e.g. 3rd Year, 1st Semester" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="cgpa">Current CGPA</label>
+                                <input id="cgpa" name="cgpa" type="text" class="input" placeholder="e.g. 3.75">
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 3. Technical Background -->
+                    <section class="form-section">
+                        <h2 class="form-section-title">3. Technical Background</h2>
+                        <div class="form-grid">
+                            <div class="form-field full">
+                                <label class="label" for="languages">Programming Languages</label>
+                                <input id="languages" name="languages" type="text" class="input"
+                                    placeholder="e.g. Python, C++, Java">
+                                <p class="form-help">Separate multiple entries with commas.</p>
+                            </div>
+
+                            <div class="form-field full">
+                                <label class="label" for="frameworks">Frameworks and Tools</label>
+                                <input id="frameworks" name="frameworks" type="text" class="input"
+                                    placeholder="e.g. PyTorch, TensorFlow, Scikit-learn">
+                                <p class="form-help">Separate multiple entries with commas.</p>
+                            </div>
+
+                            <div class="form-field full">
+                                <label class="label" for="researchInterests">Research Interests</label>
+                                <input id="researchInterests" name="researchInterests" type="text" class="input"
+                                    placeholder="e.g. Deep Learning, Computer Vision, Medical AI">
+                                <p class="form-help">Separate multiple interests with commas.</p>
+                            </div>
+
+                            <div class="form-field full">
+                                <label class="label" for="projects">Previous Projects or Research Experience</label>
+                                <textarea id="projects" name="projects" class="textarea"
+                                    placeholder="Briefly describe relevant projects, research, or technical experience."></textarea>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 4. Motivation and Availability -->
+                    <section class="form-section">
+                        <h2 class="form-section-title">4. Motivation and Availability</h2>
+                        <div class="form-grid">
+                            <div class="form-field full">
+                                <label class="label" for="motivation">Why are you interested in joining AMIRC? <span
+                                        class="req">*</span></label>
+                                <textarea id="motivation" name="motivation" class="textarea"
+                                    placeholder="Describe your research interests, motivation, and what you would like to explore at AMIRC."
+                                    required></textarea>
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="hours">Available Hours per Week <span
+                                        class="req">*</span></label>
+                                <input id="hours" name="hours" type="number" class="input" min="1" max="80"
+                                    inputmode="numeric" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="workPreference">Work Preference <span
+                                        class="req">*</span></label>
+                                <select id="workPreference" name="workPreference" class="select" required>
+                                    <option value="" disabled selected>Select preference</option>
+                                    <option value="remote">Remote</option>
+                                    <option value="hybrid">Hybrid</option>
+                                    <option value="onsite">On-site</option>
+                                </select>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 5. Professional and Academic Links -->
+                    <section class="form-section">
+                        <h2 class="form-section-title">5. Professional and Academic Links</h2>
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label class="label" for="github">GitHub Profile</label>
+                                <input id="github" name="github" type="url" class="input"
+                                    placeholder="https://github.com/username">
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="linkedin">LinkedIn Profile</label>
+                                <input id="linkedin" name="linkedin" type="url" class="input"
+                                    placeholder="https://linkedin.com/in/username">
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="website">Personal Website / Portfolio</label>
+                                <input id="website" name="website" type="url" class="input"
+                                    placeholder="https://example.com">
+                            </div>
+
+                            <div class="form-field">
+                                <label class="label" for="scholar">Google Scholar Profile</label>
+                                <input id="scholar" name="scholar" type="url" class="input"
+                                    placeholder="https://scholar.google.com/...">
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 6. Upload Your CV -->
+                    <section class="form-section">
+                        <h2 class="form-section-title">6. Upload Your CV</h2>
+                        <div class="form-field">
+                            <label class="label" for="cv">Curriculum Vitae (CV) <span class="req">*</span></label>
+                            <input id="cv" name="cv" type="file" class="file-input" accept=".pdf,.doc,.docx"
+                                required>
+                            <p class="form-help">Accepted formats: PDF, DOC, DOCX. Maximum file size: 10 MB.</p>
+                        </div>
+
+                        <label class="consent-box">
+                            <input id="consent" name="consent" type="checkbox" required>
+                            <span>
+                                I confirm that the information provided in this application is accurate. I consent to
+                                AMIRC collecting and using my information and uploaded CV for recruitment and
+                                application evaluation purposes. <span class="req">*</span>
+                            </span>
+                        </label>
+                    </section>
+
+                    <p id="applicationMessage" class="application-message" role="status" aria-live="polite"></p>
+
+                    <div class="application-actions">
+                        <a href="#" class="back-link">&larr; Back to Dashboard</a>
+                        <button id="submitApplication" type="submit" class="btn btn-primary px-8">
+                            Submit Application
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="application-footer">
+        <div class="amirc-container">
+            <div class="app-footer-bar">
+                <div class="app-footer-row">
+                    <div class="app-footer-brand">
+                        <img src="./assets/images/logo-mark.png" alt="AMIRC emblem" width="432" height="432">
+                        <div>
+                            <h2>Contact AMIRC</h2>
+                            <p>Applied Machine Intelligence Research Center</p>
+                            <p>Independent Research Center</p>
+                        </div>
+                    </div>
+                    <a href="#" class="app-footer-email">hello@amirc.org</a>
+                </div>
+                <p class="app-copyright">
+                    &copy; <span id="currentYear"></span> Applied Machine Intelligence Research Center. All rights
+                    reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+    <script src="./assets/js/validation.js" defer></script>
+    <script src="./assets/js/application.js" defer></script>
+
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#262626">
+
+    <title>Create Account | Applied Machine Intelligence Research Center</title>
+    <meta name="description"
+        content="Create a researcher account for the Applied Machine Intelligence Research Center (AMIRC).">
+
+    <link rel="icon" type="image/png" sizes="512x512" href="./assets/images/favicon-circle.png">
+
+    <link href="./assets/css/daisyui.css" rel="stylesheet">
+    <script src="./assets/js/tailwind.js"></script>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body class="auth-page overflow-x-hidden">
+
+    <main class="auth-shell">
+        <a href="./index.html" class="auth-brand" aria-label="AMIRC home">
+            <img src="./assets/images/favicon-circle.png" alt="" width="512" height="512">
+            <span>AMIRC</span>
+        </a>
+
+        <section class="auth-card" aria-labelledby="registerTitle">
+            <h1 id="registerTitle">Join AMIRC</h1>
+            <p class="auth-subtitle">Create your researcher account</p>
+
+            <form id="registerForm" class="auth-form" novalidate>
+                <div>
+                    <label class="label" for="fullName">Full name <span class="req">*</span></label>
+                    <input id="fullName" name="fullName" type="text" class="input w-full"
+                        placeholder="Your full name" autocomplete="name" required>
+                </div>
+
+                <div>
+                    <label class="label" for="email">Email address <span class="req">*</span></label>
+                    <input id="email" name="email" type="email" class="input w-full" placeholder="name@example.com"
+                        autocomplete="email" inputmode="email" spellcheck="false" aria-describedby="emailHelp"
+                        required>
+                    <p id="emailHelp" class="form-help">Use a valid address — it will be linked to your application.</p>
+                </div>
+
+                <div>
+                    <label class="label" for="confirmEmail">Confirm email address <span class="req">*</span></label>
+                    <input id="confirmEmail" name="confirmEmail" type="email" class="input w-full"
+                        placeholder="Enter your email again" autocomplete="email" inputmode="email" spellcheck="false"
+                        required>
+                </div>
+
+                <div>
+                    <label class="label" for="password">Password <span class="req">*</span></label>
+                    <input id="password" name="password" type="password" class="input w-full"
+                        placeholder="At least 8 characters" minlength="8" autocomplete="new-password" required>
+                </div>
+
+                <div>
+                    <label class="label" for="confirmPassword">Confirm password <span class="req">*</span></label>
+                    <input id="confirmPassword" name="confirmPassword" type="password" class="input w-full"
+                        placeholder="Enter your password again" minlength="8" autocomplete="new-password" required>
+                </div>
+
+                <button id="registerButton" type="submit" class="btn btn-primary auth-submit">
+                    Create Account
+                </button>
+
+                <p id="registerMessage" class="auth-message" role="status" aria-live="polite"></p>
+            </form>
+
+            <div class="auth-divider">Or</div>
+
+            <p class="auth-login">
+                Already have an account? <a href="#">Sign in</a>
+            </p>
+
+            <p class="auth-footer">
+                Applied Machine Intelligence Research Center
+            </p>
+        </section>
+
+        <p class="auth-note">
+            Preview build — your name and email stay in this browser. No password is stored and no account data is
+            sent to a server.
+        </p>
+    </main>
+
+    <script src="./assets/js/main.js" defer></script>
+    <script src="./assets/js/validation.js" defer></script>
+    <script src="./assets/js/register.js" defer></script>
+
+</body>
+
+</html>

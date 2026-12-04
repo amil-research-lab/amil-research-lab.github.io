@@ -2,15 +2,24 @@
 
 Website for the **Applied Machine Intelligence Research Center (AMIRC)**.
 
-The layout follows the AIRC site structure, restyled as a modern black-and-white research center. The copy has been adapted for AMIRC, with the about page rewritten in a distinct, formal voice.
+The layout follows the AIRC site structure, restyled as a modern ash-monochrome research center. The copy has been adapted for AMIRC, with the about page rewritten in a distinct, formal voice.
 
 ## Pages
 
 - `index.html` — homepage
 - `about.html` — mission, vision, research focus, research culture
 - `team.html` — advisors, founders, senior research fellows, research assistants
+- `join.html` — open Research Assistant position and application pathway
+- `register.html` — account creation with email confirmation
+- `application.html` — research application form based on the supplied `app.pdf`
 
-Home, About and People are linked internally. All other links (research pages, publications, join/account, legal, personal websites) remain `#` placeholders by request.
+Home, About, People, Join, Create Account and the application flow are linked. Research, publication, login/dashboard, legal and personal links remain `#` placeholders.
+
+## Recruitment flow
+
+`Explore Opportunities` / `Join AMIRC` → `join.html` → `Create Account` → `register.html` → `application.html`.
+
+Registration validates the email format, rejects placeholder domains such as `example.com`, and requires the email to be entered twice. The application page reads the registered name and email, locks the email field, and validates the application and CV before storing it.
 
 ## Run
 
@@ -30,7 +39,9 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 - **Founder portraits** — `founder-riasad.png` and `founder-tanvir.png` are monogram placeholders. Replace with real portrait files at the same paths.
 - **Team profiles** — Advisors, Senior Research Fellows, and Research Assistants each have three placeholder profile cards. Founders shows only the two named founders. Replace `profile-placeholder.png` and the card labels when real details are available.
 - **Emails** — `hello@amirc.org` on the contact strip, `riasad.alvi@amirc.org`, and `tanvir.ahmed@amirc.org` on the team page are placeholders. If you change the contact email, update both the displayed text and the copy button constant in `assets/js/main.js`.
-- **Links** — all links not connected to the three finished pages are placeholders. Placeholder links do not jump to the top and close open menus.
+- **Links** — research, publication, login/dashboard, legal and personal links remain placeholders. Placeholder links do not jump to the top and close open menus.
+- **Recruitment data** — this is a client-side preview, not a production account system. No password is stored, no data is sent to a server, and the CV is not uploaded; only the applicant name, email and application field values are stored in `localStorage` (with the CV filename/size). A database and authentication backend are still required for real applications.
+- **Applicant login / dashboard** — not built yet; the related buttons remain placeholders.
 
 ## Brand
 
@@ -50,6 +61,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 - Reviewed and tested at 320, 360, 390, 768, 1024, 1280, 1440 and 1920 px with no horizontal overflow.
 - No missing assets, console errors or external requests.
 - Desktop dropdowns, mobile menu, hover states, keyboard focus, and copy-email feedback tested.
+- Registration validation tested for malformed email, placeholder domain, mismatched email, short password and successful submission; the flow was tested on both HTTP and `file://`. The application guard, prefill, CV checks and local submission were tested.
 - Adversarial reviews caught and fixed: an invisible nav CTA, invisible mobile-menu labels, header wrapping at 1024 px, low-contrast small labels, and missing focus outlines on dark panels.
 
 ## Structure
@@ -58,6 +70,9 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 index.html
 about.html
 team.html
+join.html
+register.html
+application.html
 assets/
   css/
     daisyui.css
@@ -65,6 +80,9 @@ assets/
   js/
     tailwind.js
     main.js
+    validation.js
+    register.js
+    application.js
   fonts/
     inter-latin-wght-normal.woff2
     LICENSE-Inter.txt
@@ -98,6 +116,7 @@ This folder is a Git repository. Tagged restore points:
 - `v7-name-logo` — shorter center name and updated logo
 - `v8-senior-research-fellows` — Senior Mentors renamed to Senior Research Fellows
 - `v9-founders-cards` — founders presented in the same card style as other team profiles
+- `v10-recruitment-flow` — join page, registration and application flow
 
 Useful commands:
 
