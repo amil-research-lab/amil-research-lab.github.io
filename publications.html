@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#262626">
+
+    <title>Publications | Applied Machine Intelligence Lab</title>
+    <meta name="description"
+        content="Selected publications from the Applied Machine Intelligence Lab (AMIL).">
+
+    <link rel="icon" type="image/png" sizes="512x512" href="./assets/images/favicon-circle.png">
+
+    <!-- DaisyUI and Tailwind CSS (vendored so the page works offline) -->
+    <link href="./assets/css/daisyui.css" rel="stylesheet">
+    <script src="./assets/js/tailwind.js"></script>
+
+    <!-- Shared AMIL stylesheet -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body class="overflow-x-hidden">
+
+    <!-- Header and navigation -->
+    <header class="site-header text-white">
+        <div class="amil-container header-shell">
+            <div class="navbar !min-h-[72px] !bg-transparent !border-0 !shadow-none px-0">
+
+                <div class="navbar-start">
+                    <a href="./index.html" class="site-brand" aria-label="AMIL home">
+                        <img src="./assets/images/logo-amil.png"
+                            alt="AMIL — Applied Machine Intelligence Lab" width="1673" height="455"
+                            class="h-10 w-auto sm:h-12">
+                    </a>
+                </div>
+
+                <!-- Desktop navigation -->
+                <nav class="navbar-end hidden lg:flex" aria-label="Main navigation">
+                    <ul class="menu menu-horizontal items-center gap-1">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About</a></li>
+                        <li><a href="./team.html">People</a></li>
+                        <li><a href="#">Research</a></li>
+                        <li><a href="./publications.html" aria-current="page">Publications</a></li>
+                        <li>
+                            <a href="./join.html" class="nav-cta ml-2">Join AMIL</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Mobile navigation -->
+                <div class="navbar-end lg:hidden">
+                    <div class="dropdown dropdown-end">
+                        <button type="button" tabindex="0" class="btn btn-ghost text-white hover:bg-white/10"
+                            aria-label="Open navigation menu">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
+                        </button>
+
+                        <ul tabindex="0" class="menu dropdown-content nav-mobile-menu z-50">
+                            <li><a href="./index.html">Home</a></li>
+                            <li><a href="./about.html">About AMIL</a></li>
+                            <li><a href="./team.html">People</a></li>
+                            <li><a href="#">Research</a></li>
+                            <li><a href="./publications.html" aria-current="page">Publications</a></li>
+                            <li class="mt-2"><a href="./join.html" class="font-semibold">Join AMIL</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Publications -->
+        <section id="publications" class="amil-bg-light py-16 md:py-20">
+            <div class="amil-container">
+                <h1 class="mb-8 text-2xl font-bold tracking-[-0.03em] text-neutral-900 md:text-3xl">
+                    Publications
+                </h1>
+                <hr class="amil-section-rule">
+                <article class="amil-publication">
+                    <div class="amil-pub-thumb">
+                        <img src="./assets/images/publications/deny.png"
+                            alt="DENY-LOCK overview diagram" width="480" height="197">
+                    </div>
+                    <div class="amil-pub-body">
+                        <p class="amil-pub-venue">NeurIPS 2026 Workshop [AIWILD]</p>
+                        <h2 class="amil-pub-title">
+                            <a href="https://neurips.cc/virtual/2026/loc/sydney/168227"
+                                target="_blank" rel="noopener noreferrer">
+                                The Denial Illusion: Measuring Safety Failures After Agent Replanning
+                            </a>
+                        </h2>
+                        <p class="amil-pub-authors">
+                            <b>Riasad Alvi</b><sup>1</sup>
+                        </p>
+                        <p class="amil-pub-affil">
+                            <sup>1</sup> United International University, Dhaka, Bangladesh
+                        </p>
+                        <p class="amil-pub-links">
+                            <a href="https://alvi-uiu.github.io/DENY-LOCK/" target="_blank"
+                                rel="noopener noreferrer">Project Page</a>
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    <!-- Contact -->
+        <section class="amil-bg-primary py-12 text-white">
+            <div class="amil-container">
+                <div class="flex flex-col items-center justify-between gap-7 lg:flex-row">
+                    <div class="flex items-center gap-5">
+                        <img src="./assets/images/logo-mark.png" alt="AMIL emblem" width="432" height="432" class="h-14 w-14 object-contain">
+                        <div>
+                            <h2 class="text-xl font-bold text-white">Contact AMIL</h2>
+                            <p class="mt-1 text-white/75">Applied Machine Intelligence Lab</p>
+                            <p class="text-sm text-white/50">Independent Research Lab</p>
+                        </div>
+                    </div>
+
+                    <div class="flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row">
+                        <a href="mailto:ami.lab.research@gmail.com"
+                            class="contact-email rounded-lg border border-white/40 px-5 py-3 text-white hover:bg-white/10 hover:!text-white">
+                            ami.lab.research@gmail.com
+                        </a>
+                        <button id="copyEmailButton" type="button"
+                            class="btn border-white bg-white !text-[#171717] hover:border-neutral-200 hover:bg-neutral-200">
+                            Copy Email
+                        </button>
+                    </div>
+                </div>
+                <p id="copyMessage" class="mt-3 hidden text-right text-sm text-white" aria-live="polite"></p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="amil-footer">
+        <div class="amil-container">
+            <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+                <div class="col-span-2">
+                    <h2 class="text-xl font-bold text-white">Applied Machine Intelligence Lab</h2>
+                    <p class="mt-3 max-w-md text-sm leading-relaxed text-neutral-400">
+                        An independent research lab advancing machine intelligence through scientific
+                        exploration and collaborative research.
+                    </p>
+                    <p class="mt-3 text-sm">
+                        <a href="#" class="text-neutral-400 hover:underline">Privacy Policy</a>
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="mb-4 font-semibold text-white">Explore</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="./about.html">About AMIL</a></li>
+                        <li><a href="./team.html">People</a></li>
+                        <li><a href="#">Research</a></li>
+                        <li><a href="./publications.html">Publications</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="mb-4 font-semibold text-white">Get Involved</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="./join.html">Join AMIL</a></li>
+                        <li><a href="./register.html">Create Account</a></li>
+                        <li><a href="#">Applicant Login</a></li>
+                        <li><a href="mailto:ami.lab.research@gmail.com">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-10 border-t border-white/10 pt-6 text-center">
+                <p class="text-sm text-neutral-400">
+                    &copy; <span id="currentYear"></span> Applied Machine Intelligence Lab. All rights
+                    reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js" defer></script>
+
+</body>
+
+</html>

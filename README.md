@@ -172,6 +172,7 @@ This folder is a Git repository. Tagged restore points:
 - `v28-unified-ash-homepage` — one ash background with dark full-width divider rules
 - `v29-news-paper-title` — paper title included in the news item
 - `v30-simple-nav` — Research and Publications dropdowns removed
+- `v31-publications-page` — dedicated Publications page; People intro removed
 
 Useful commands:
 
