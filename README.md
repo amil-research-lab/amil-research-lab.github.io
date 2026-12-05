@@ -173,6 +173,7 @@ This folder is a Git repository. Tagged restore points:
 - `v29-news-paper-title` — paper title included in the news item
 - `v30-simple-nav` — Research and Publications dropdowns removed
 - `v31-publications-page` — dedicated Publications page; People intro removed
+- `v32-about-rewrite` — homepage About copy rewritten
 
 Useful commands:
 
