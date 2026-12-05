@@ -46,7 +46,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 ## Brand
 
 - Lab name: **Applied Machine Intelligence Lab** (**AMIL**)
-- Founders: **Riasad Alvi** (Co-Founder & Research Lead; Research Assistant, UIU) — https://alvi-uiu.github.io/; **Sheikh Tanvir Ahmed** (Co-Founder & Academic Director; Lecturer, UIU) — https://sa-tanvir.github.io/
+- Founders: **Riasad Alvi** — https://alvi-uiu.github.io/; **Sheikh Tanvir Ahmed** — https://sa-tanvir.github.io/
 - The supplied logo (`assets/images/source/logo-original.jpeg`) was converted into transparent white assets for the dark header and contact strip:
   - `assets/images/logo-amil.png` — full horizontal logo
   - `assets/images/logo-mark.png` — emblem only
@@ -157,14 +157,16 @@ This folder is a Git repository. Tagged restore points:
 - `v11-official-email` — official Gmail contact address applied site-wide
 - `v12-email-box-shutter` — local camera-shutter animation in the Gmail box
 - `v13-slower-shutter` — shutter slowed to 1.6 seconds for visibility
-- `v14-founder-titles` — founder role labels updated to Co-Founder & Research Director
-- `v15-founder-titles-split` — Tanvir set as Co-Founder & Executive Director
+- `v14-founder-titles` — founder role label update
+- `v15-founder-titles-split` — founder role label split
 - `v16-github-profile-icon` — circular organization avatar exported as a standalone PNG
 - `v17-deploy-ready` — GitHub Pages deployment notes and .nojekyll
 - `v18-rebrand-amil` — Applied Machine Intelligence Lab name, logo, email and GitHub account updated
-- `v19-founder-lead-titles` — final Research Lead and Academic Director titles
+- `v19-founder-lead-titles` — founder title update
 - `v20-new-github-url` — site URL moved to amil-research-lab.github.io
-- `v21-founder-homepages` — founder designations and personal homepages added
+- `v21-founder-homepages` — founder personal homepages added
+- `v22-founder-cofounder` — founder role simplification (later reverted)
+- `v23-remove-founder-designations` — founder role/designation labels removed; section heading is sufficient
 
 Useful commands:
 
