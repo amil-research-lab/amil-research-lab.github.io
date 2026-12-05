@@ -33,5 +33,5 @@
         return domainParts[domainParts.length - 1].length >= 2;
     }
 
-    window.AMIRCValidation = { normalizeEmail, isValidEmail };
+    window.AMILValidation = { normalizeEmail, isValidEmail };
 })();

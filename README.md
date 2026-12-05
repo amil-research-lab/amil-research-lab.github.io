@@ -1,8 +1,8 @@
-# AMIRC Website
+# AMIL Website
 
-Website for the **Applied Machine Intelligence Research Center (AMIRC)**.
+Website for the **Applied Machine Intelligence Lab (AMIL)**.
 
-The layout follows the AIRC site structure, restyled as a modern ash-monochrome research center. The copy has been adapted for AMIRC, with the about page rewritten in a distinct, formal voice.
+The layout follows the AIRC site structure, restyled as a modern ash-monochrome research lab. The copy has been adapted for AMIL, with the about page rewritten in a distinct, formal voice.
 
 ## Pages
 
@@ -17,7 +17,7 @@ Home, About, People, Join, Create Account and the application flow are linked. R
 
 ## Recruitment flow
 
-`Explore Opportunities` / `Join AMIRC` → `join.html` → `Create Account` → `register.html` → `application.html`.
+`Explore Opportunities` / `Join AMIL` → `join.html` → `Create Account` → `register.html` → `application.html`.
 
 Registration validates the email format, rejects placeholder domains such as `example.com`, and requires the email to be entered twice. The application page reads the registered name and email, locks the email field, and validates the application and CV before storing it.
 
@@ -38,17 +38,17 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 - **Hero visual** — `assets/images/hero.jpg` is a monochrome branded placeholder.
 - **Founder portraits** — `founder-riasad.png` and `founder-tanvir.png` are monogram placeholders. Replace with real portrait files at the same paths.
 - **Team profiles** — Advisors, Senior Research Fellows, and Research Assistants each have three placeholder profile cards. Founders shows only the two named founders. Replace `profile-placeholder.png` and the card labels when real details are available.
-- **Email** — the official contact address is **amirc.research@gmail.com**. It is used in the contact strips, footer contact links, founder cards and the copy-email button. If it changes, update the displayed links and the copy constant in `assets/js/main.js`.
+- **Email** — the official contact address is **ami.lab.research@gmail.com**. It is used in the contact strips, footer contact links, founder cards and the copy-email button. If it changes, update the displayed links and the copy constant in `assets/js/main.js`.
 - **Links** — research, publication, login/dashboard, legal and personal links remain placeholders. Placeholder links do not jump to the top and close open menus.
 - **Recruitment data** — this is a client-side preview, not a production account system. No password is stored, no data is sent to a server, and the CV is not uploaded; only the applicant name, email and application field values are stored in `localStorage` (with the CV filename/size). A database and authentication backend are still required for real applications.
 - **Applicant login / dashboard** — not built yet; the related buttons remain placeholders.
 
 ## Brand
 
-- Lab name: **Applied Machine Intelligence Research Center** (**AMIRC**)
+- Lab name: **Applied Machine Intelligence Lab** (**AMIL**)
 - Founders: **Riasad Alvi** and **Sheikh Tanvir Ahmed**
 - The supplied logo (`assets/images/source/logo-original.jpeg`) was converted into transparent white assets for the dark header and contact strip:
-  - `assets/images/logo-amirc.png` — full horizontal logo
+  - `assets/images/logo-amil.png` — full horizontal logo
   - `assets/images/logo-mark.png` — emblem only
   - `assets/images/favicon-circle.png` — circular ash/white favicon with a transparent background
   - `assets/images/github-profile-icon.png` — 512 × 512 PNG copy of the circular logo for the GitHub organization avatar
@@ -88,7 +88,7 @@ assets/
     inter-latin-wght-normal.woff2
     LICENSE-Inter.txt
   images/
-    logo-amirc.png
+    logo-amil.png
     logo-mark.png
     favicon-circle.png
     github-profile-icon.png
@@ -107,16 +107,17 @@ assets/
 
 ## Publish on GitHub Pages
 
-Use a **public** repository named exactly `amirc-lab.github.io` under the `amirc-lab` organization. That makes the organization site available at:
+Use a **public** repository named exactly `ami-research-lab.github.io` under the `ami-research-lab` organization. That makes the organization site available at:
 
-**https://amirc-lab.github.io/**
+**https://ami-research-lab.github.io/**
 
-1. On GitHub, create the repository `amirc-lab/amirc-lab.github.io` (public) **without** a README, .gitignore, or license.
+1. On GitHub, create the repository `ami-research-lab/ami-research-lab.github.io` (public) **without** a README, .gitignore, or license.
 2. From this folder, connect the local history and push:
 
 ```bash
 cd /home/alvi/Music/amirc-website
-git remote add origin https://github.com/amirc-lab/amirc-lab.github.io.git
+git remote set-url origin https://github.com/ami-research-lab/ami-research-lab.github.io.git
+# If origin does not exist yet: git remote add origin https://github.com/ami-research-lab/ami-research-lab.github.io.git
 git push -u origin main
 git push origin --tags
 ```
@@ -125,8 +126,8 @@ If prompted for a password, use a GitHub personal access token with repository c
 
 3. In the repository, go to **Settings → Pages**.
 4. Set **Source** to **Deploy from a branch**, branch **main**, folder **/ (root)**, then save.
-5. Wait for GitHub to publish, then open **https://amirc-lab.github.io/**.
-6. In the repository's **About** panel, set the website to **https://amirc-lab.github.io/**.
+5. Wait for GitHub to publish, then open **https://ami-research-lab.github.io/**.
+6. In the repository's **About** panel, set the website to **https://ami-research-lab.github.io/**.
 
 The `.nojekyll` file in this repository disables Jekyll processing, which is appropriate for this static site. Future updates only need:
 
@@ -160,6 +161,7 @@ This folder is a Git repository. Tagged restore points:
 - `v15-founder-titles-split` — Tanvir set as Co-Founder & Executive Director
 - `v16-github-profile-icon` — circular organization avatar exported as a standalone PNG
 - `v17-deploy-ready` — GitHub Pages deployment notes and .nojekyll
+- `v18-rebrand-amil` — Applied Machine Intelligence Lab name, logo, email and GitHub account updated
 
 Useful commands:
 

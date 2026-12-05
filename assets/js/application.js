@@ -1,8 +1,8 @@
 (function () {
     const form = document.getElementById("applicationForm");
-    if (!form || !window.AMIRCValidation) return;
+    if (!form || !window.AMILValidation) return;
 
-    const { normalizeEmail, isValidEmail } = window.AMIRCValidation;
+    const { normalizeEmail, isValidEmail } = window.AMILValidation;
 
     const nameInput = document.getElementById("applicantName");
     const emailInput = document.getElementById("applicantEmail");
@@ -10,9 +10,9 @@
     const submitButton = document.getElementById("submitApplication");
     const message = document.getElementById("applicationMessage");
 
-    const APPLICANT_KEY = "amircApplicant";
-    const APPLICATION_KEY = "amircApplication";
-    const WINDOW_PREFIX = "amircApplicant:";
+    const APPLICANT_KEY = "amilApplicant";
+    const APPLICATION_KEY = "amilApplication";
+    const WINDOW_PREFIX = "amilApplicant:";
 
     function readApplicant() {
         try {
@@ -135,7 +135,7 @@
 
         try {
             localStorage.setItem(APPLICATION_KEY, JSON.stringify(application));
-            showSuccess("Application submitted. Your details are saved only in this browser for the AMIRC preview.");
+            showSuccess("Application submitted. Your details are saved only in this browser for the AMIL preview.");
         } catch (error) {
             showSuccess("Application completed for this preview. This browser could not save a copy.");
         }

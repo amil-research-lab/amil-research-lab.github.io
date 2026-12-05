@@ -116,7 +116,7 @@
       <circle cx="1264" cy="292" r="5" opacity="0.3"/>
     </g>
     <text x="1224" y="349" font-family="DejaVu Sans" font-weight="bold" font-size="22"
-          fill="#FFFFFF" fill-opacity="0.72" letter-spacing="6">AMIRC / RESEARCH INTELLIGENCE</text>
+          fill="#FFFFFF" fill-opacity="0.72" letter-spacing="6">AMIL / RESEARCH INTELLIGENCE</text>
     <line x1="1224" y1="382" x2="1782" y2="382" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1.5"/>
 
     <g stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="1.4">
@@ -146,12 +146,12 @@
     <line x1="1224" y1="976" x2="1782" y2="976" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
     <g font-family="DejaVu Sans" font-size="17" fill="#FFFFFF" fill-opacity="0.42" letter-spacing="2">
       <text x="1224" y="1004">MODEL PERFORMANCE</text>
-      <text x="1690" y="1004">AMIRC · 2026</text>
+      <text x="1690" y="1004">AMIL · 2026</text>
     </g>
   </g>
 
   <g font-family="DejaVu Sans" font-size="20" fill="#FFFFFF" letter-spacing="7">
-    <text x="92" y="116" fill-opacity="0.42">AMIRC / VISUAL 01</text>
+    <text x="92" y="116" fill-opacity="0.42">AMIL / VISUAL 01</text>
     <text x="1908" y="116" text-anchor="end" fill-opacity="0.26">APPLIED MACHINE INTELLIGENCE</text>
   </g>
   <line x1="92" y1="148" x2="400" y2="148" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="2"/>

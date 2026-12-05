@@ -6,7 +6,7 @@ if (currentYear) {
 }
 
 
-// Copy the AMIRC contact email
+// Copy the AMIL contact email
 const copyButton = document.getElementById("copyEmailButton");
 const copyMessage = document.getElementById("copyMessage");
 
@@ -45,7 +45,7 @@ if (copyButton && copyMessage) {
 
     copyButton.addEventListener("click", async () => {
         playEmailShutter();
-        const email = "amirc.research@gmail.com";
+        const email = "ami.lab.research@gmail.com";
 
         try {
             await navigator.clipboard.writeText(email);

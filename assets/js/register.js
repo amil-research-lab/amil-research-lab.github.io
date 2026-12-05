@@ -1,8 +1,8 @@
 (function () {
     const form = document.getElementById("registerForm");
-    if (!form || !window.AMIRCValidation) return;
+    if (!form || !window.AMILValidation) return;
 
-    const { normalizeEmail, isValidEmail } = window.AMIRCValidation;
+    const { normalizeEmail, isValidEmail } = window.AMILValidation;
 
     const fullName = document.getElementById("fullName");
     const email = document.getElementById("email");
@@ -12,8 +12,8 @@
     const button = document.getElementById("registerButton");
     const message = document.getElementById("registerMessage");
 
-    const APPLICANT_KEY = "amircApplicant";
-    const APPLICATION_KEY = "amircApplication";
+    const APPLICANT_KEY = "amilApplicant";
+    const APPLICATION_KEY = "amilApplication";
 
     function clearMessage() {
         message.textContent = "";
@@ -81,7 +81,7 @@
 
         // Carry the account across the redirect even if localStorage is restricted
         // (as can happen when opening the site directly through file://).
-        window.name = "amircApplicant:" + JSON.stringify(applicant);
+        window.name = "amilApplicant:" + JSON.stringify(applicant);
 
         try {
             localStorage.setItem(APPLICANT_KEY, JSON.stringify(applicant));
