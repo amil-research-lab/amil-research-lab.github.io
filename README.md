@@ -167,6 +167,7 @@ This folder is a Git repository. Tagged restore points:
 - `v23-remove-founder-designations` — founder role/designation labels removed
 - `v24-restore-founder-designations` — academic designations restored; only founder role labels removed
 - `v25-homepage-redesign` — homepage rebuilt around About, News and Selected Publications
+- `v26-wide-homepage-layout` — full-width justified About copy, full-width rules and linked paper title
 
 Useful commands:
 
