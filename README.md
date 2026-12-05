@@ -107,17 +107,17 @@ assets/
 
 ## Publish on GitHub Pages
 
-Use a **public** repository named exactly `ami-research-lab.github.io` under the `ami-research-lab` organization. That makes the organization site available at:
+Use a **public** repository named exactly `amil-research-lab.github.io` under the `amil-research-lab` organization. That makes the organization site available at:
 
-**https://ami-research-lab.github.io/**
+**https://amil-research-lab.github.io/**
 
-1. On GitHub, create the repository `ami-research-lab/ami-research-lab.github.io` (public) **without** a README, .gitignore, or license.
+1. On GitHub, create the repository `amil-research-lab/amil-research-lab.github.io` (public) **without** a README, .gitignore, or license.
 2. From this folder, connect the local history and push:
 
 ```bash
 cd /home/alvi/Music/amirc-website
-git remote set-url origin https://github.com/ami-research-lab/ami-research-lab.github.io.git
-# If origin does not exist yet: git remote add origin https://github.com/ami-research-lab/ami-research-lab.github.io.git
+git remote set-url origin https://github.com/amil-research-lab/amil-research-lab.github.io.git
+# If origin does not exist yet: git remote add origin https://github.com/amil-research-lab/amil-research-lab.github.io.git
 git push -u origin main
 git push origin --tags
 ```
@@ -126,8 +126,8 @@ If prompted for a password, use a GitHub personal access token with repository c
 
 3. In the repository, go to **Settings → Pages**.
 4. Set **Source** to **Deploy from a branch**, branch **main**, folder **/ (root)**, then save.
-5. Wait for GitHub to publish, then open **https://ami-research-lab.github.io/**.
-6. In the repository's **About** panel, set the website to **https://ami-research-lab.github.io/**.
+5. Wait for GitHub to publish, then open **https://amil-research-lab.github.io/**.
+6. In the repository's **About** panel, set the website to **https://amil-research-lab.github.io/**.
 
 The `.nojekyll` file in this repository disables Jekyll processing, which is appropriate for this static site. Future updates only need:
 
@@ -163,6 +163,7 @@ This folder is a Git repository. Tagged restore points:
 - `v17-deploy-ready` — GitHub Pages deployment notes and .nojekyll
 - `v18-rebrand-amil` — Applied Machine Intelligence Lab name, logo, email and GitHub account updated
 - `v19-founder-lead-titles` — final Research Lead and Academic Director titles
+- `v20-new-github-url` — site URL moved to amil-research-lab.github.io
 
 Useful commands:
 
