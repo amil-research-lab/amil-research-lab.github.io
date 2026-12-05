@@ -162,6 +162,7 @@ This folder is a Git repository. Tagged restore points:
 - `v16-github-profile-icon` — circular organization avatar exported as a standalone PNG
 - `v17-deploy-ready` — GitHub Pages deployment notes and .nojekyll
 - `v18-rebrand-amil` — Applied Machine Intelligence Lab name, logo, email and GitHub account updated
+- `v19-founder-lead-titles` — final Research Lead and Academic Director titles
 
 Useful commands:
 
