@@ -46,7 +46,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 ## Brand
 
 - Lab name: **Applied Machine Intelligence Lab** (**AMIL**)
-- Founders: **Riasad Alvi** — https://alvi-uiu.github.io/; **Sheikh Tanvir Ahmed** — https://sa-tanvir.github.io/
+- Founders: **Riasad Alvi** — Research Assistant, UIU — https://alvi-uiu.github.io/; **Sheikh Tanvir Ahmed** — Lecturer, UIU — https://sa-tanvir.github.io/
 - The supplied logo (`assets/images/source/logo-original.jpeg`) was converted into transparent white assets for the dark header and contact strip:
   - `assets/images/logo-amil.png` — full horizontal logo
   - `assets/images/logo-mark.png` — emblem only
@@ -166,7 +166,8 @@ This folder is a Git repository. Tagged restore points:
 - `v20-new-github-url` — site URL moved to amil-research-lab.github.io
 - `v21-founder-homepages` — founder personal homepages added
 - `v22-founder-cofounder` — founder role simplification (later reverted)
-- `v23-remove-founder-designations` — founder role/designation labels removed; section heading is sufficient
+- `v23-remove-founder-designations` — founder role/designation labels removed
+- `v24-restore-founder-designations` — academic designations restored; only founder role labels removed
 
 Useful commands:
 
