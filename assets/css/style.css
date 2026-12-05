@@ -1404,11 +1404,11 @@ footer {
     height: 4px;
     margin: 0 0 26px;
     border: 0;
-    background: #CFCFCF;
+    background: #8A8A8A;
 }
 
 .amil-news-list {
-    border-top: 1px solid var(--amil-border);
+    border-top: 0;
 }
 
 .amil-news-item {
@@ -1416,7 +1416,7 @@ footer {
     align-items: baseline;
     gap: 24px;
     padding: 15px 0;
-    border-bottom: 1px solid var(--amil-border);
+    border-bottom: 1px solid #BDBDBD;
 }
 
 .amil-news-date {
@@ -1439,8 +1439,8 @@ footer {
     column-gap: 28px;
     align-items: center;
     padding: 24px 0;
-    border-top: 1px solid var(--amil-border);
-    border-bottom: 1px solid var(--amil-border);
+    border-top: 0;
+    border-bottom: 1px solid #BDBDBD;
 }
 
 .amil-pub-thumb img {

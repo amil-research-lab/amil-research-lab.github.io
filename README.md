@@ -169,6 +169,7 @@ This folder is a Git repository. Tagged restore points:
 - `v25-homepage-redesign` — homepage rebuilt around About, News and Selected Publications
 - `v26-wide-homepage-layout` — full-width justified About copy, full-width rules and linked paper title
 - `v27-heading-spacing` — equal spacing after homepage section headings
+- `v28-unified-ash-homepage` — one ash background with dark full-width divider rules
 
 Useful commands:
 
