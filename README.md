@@ -170,6 +170,7 @@ This folder is a Git repository. Tagged restore points:
 - `v26-wide-homepage-layout` — full-width justified About copy, full-width rules and linked paper title
 - `v27-heading-spacing` — equal spacing after homepage section headings
 - `v28-unified-ash-homepage` — one ash background with dark full-width divider rules
+- `v29-news-paper-title` — paper title included in the news item
 
 Useful commands:
 

@@ -1433,6 +1433,17 @@ footer {
     line-height: 1.55;
 }
 
+.amil-news-paper {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: #BDBDBD;
+    text-underline-offset: 3px;
+}
+
+.amil-news-paper:hover {
+    text-decoration-color: currentColor;
+}
+
 .amil-publication {
     display: grid;
     grid-template-columns: 238px minmax(0, 1fr);
