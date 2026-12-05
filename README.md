@@ -6,7 +6,7 @@ The layout follows the AIRC site structure, restyled as a modern ash-monochrome 
 
 ## Pages
 
-- `index.html` — homepage
+- `index.html` — homepage with About, News and Selected Publications
 - `about.html` — mission, vision, research focus, research culture
 - `team.html` — advisors, founders, senior research fellows, research assistants
 - `join.html` — open Research Assistant position and application pathway
@@ -35,7 +35,6 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 
 ## Placeholders
 
-- **Hero visual** — `assets/images/hero.jpg` is a monochrome branded placeholder.
 - **Founder portraits** — `founder-riasad.png` and `founder-tanvir.png` are monogram placeholders. Replace with real portrait files at the same paths.
 - **Team profiles** — Advisors, Senior Research Fellows, and Research Assistants each have three placeholder profile cards. Founders shows only the two named founders. Replace `profile-placeholder.png` and the card labels when real details are available.
 - **Email** — the official contact address is **ami.lab.research@gmail.com**. It is used in the contact strips, footer contact links, founder cards and the copy-email button. If it changes, update the displayed links and the copy constant in `assets/js/main.js`.
@@ -57,7 +56,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 ## Design and QA
 
 - Ash palette: `#262626` header, `#2A2A2A` panels/buttons, `#1F1F1F` footer, `#F3F3F3` page, `#FCFCFC` section surfaces, white cards.
-- Very subtle 8 px checker/pixel texture on dark surfaces, with a tiny pixel marker beside section eyebrows. The hero visual and founder avatars use the same motif.
+- Very subtle 8 px checker/pixel texture on dark surfaces, with a tiny pixel marker beside section eyebrows. Founder avatars and placeholder profiles use the same motif.
 - The header is full-bleed on desktop so the logo sits at the left page edge and navigation at the right; it aligns to the content grid on mobile.
 - Reviewed and tested at 320, 360, 390, 768, 1024, 1280, 1440 and 1920 px with no horizontal overflow.
 - No missing assets, console errors or external requests.
@@ -93,12 +92,11 @@ assets/
     favicon-circle.png
     github-profile-icon.png
     profile-placeholder.png
-    hero.jpg
+    publications/deny.png
     founder-riasad.png
     founder-tanvir.png
     source/
       logo-original.jpeg
-      hero.svg
       founder-riasad.svg
       founder-tanvir.svg
       profile-placeholder.svg
@@ -168,6 +166,7 @@ This folder is a Git repository. Tagged restore points:
 - `v22-founder-cofounder` — founder role simplification (later reverted)
 - `v23-remove-founder-designations` — founder role/designation labels removed
 - `v24-restore-founder-designations` — academic designations restored; only founder role labels removed
+- `v25-homepage-redesign` — homepage rebuilt around About, News and Selected Publications
 
 Useful commands:
 

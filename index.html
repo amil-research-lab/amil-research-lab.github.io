@@ -8,7 +8,7 @@
 
     <title>Applied Machine Intelligence Lab | AMIL</title>
     <meta name="description"
-        content="The Applied Machine Intelligence Lab (AMIL) is an independent research lab focused on machine intelligence, scientific exploration, and collaborative research.">
+        content="The Applied Machine Intelligence Lab (AMIL) is a non-profit, student-led, community-driven academic research organization working in machine learning and related fields.">
 
     <link rel="icon" type="image/png" sizes="512x512" href="./assets/images/favicon-circle.png">
 
@@ -97,174 +97,86 @@
     </header>
 
     <main>
-        <!-- Hero -->
-        <section class="amil-bg-light py-16 md:py-24">
+        <!-- About the Lab -->
+        <section id="about" class="bg-white py-16 md:py-20">
             <div class="amil-container">
-                <div class="flex flex-col items-center gap-12 md:flex-row">
-                    <div class="w-full flex-1">
-                        <p class="eyebrow amil-text-primary mb-5">
-                            Independent Research Lab
+                <div class="mx-auto max-w-4xl">
+                    <p class="eyebrow amil-text-primary mb-3">About the Lab</p>
+                    <h1 class="text-2xl font-bold tracking-[-0.03em] text-neutral-900 md:text-3xl">
+                        Applied Machine Intelligence Lab
+                    </h1>
+                    <div class="mt-6 max-w-3xl space-y-4 text-base leading-relaxed text-neutral-600 md:text-lg">
+                        <p>
+                            The Applied Machine Intelligence Lab (AMIL) is a non-profit, student-led,
+                            community-driven academic research organization. We are an independent group of students
+                            and researchers from various academic institutions, collaborating to advance knowledge in
+                            machine learning and related fields.
                         </p>
-
-                        <h1 class="text-4xl font-bold leading-[1.08] tracking-[-0.035em] text-neutral-900 md:text-5xl lg:text-6xl">
-                            Independent Research.
-                            <span class="amil-text-accent">Intelligent Solutions.</span>
-                        </h1>
-
-                        <p class="mt-7 text-lg leading-relaxed text-neutral-600">
-                            The Applied Machine Intelligence Lab (AMIL) is an independent research lab focused on advancing machine intelligence through scientific exploration,
-                            collaboration, and innovation.
+                        <p>
+                            We believe that meaningful research grows through curiosity, generosity, and the
+                            willingness to learn together. AMIL is a space where early-career researchers can ask
+                            thoughtful questions, share ideas openly, and support one another through the uncertainties
+                            of research. We value rigor, kindness, and the diverse perspectives that come from working
+                            across institutions and disciplines.
                         </p>
-
-                        <p class="mt-4 leading-relaxed text-neutral-600">
-                            We aim to develop efficient, reliable, and impactful AI systems while creating
-                            opportunities for aspiring researchers.
-                        </p>
-
-                        <div class="mt-8 flex flex-wrap gap-4">
-                            <a href="#" class="btn btn-primary px-7">Explore Research</a>
-                            <a href="./about.html" class="btn btn-outline px-7">About AMIL</a>
-                        </div>
-                    </div>
-
-                    <div class="w-full flex-1">
-                        <img src="./assets/images/hero.jpg" alt="Monochrome AMIL research visual placeholder" width="2000" height="1380"
-                            class="w-full rounded-xl border border-neutral-200 object-cover shadow-sm"
-                            fetchpriority="high">
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- About AMIL -->
-        <section class="amil-bg-surface py-16 md:py-20">
+        <!-- News -->
+        <section id="news" class="amil-bg-light py-14 md:py-16">
             <div class="amil-container">
-                <div class="grid items-center gap-10 md:grid-cols-2 md:gap-12">
-                    <div>
-                        <p class="eyebrow amil-text-primary mb-3">About AMIL</p>
-                        <h2 class="text-3xl font-bold text-neutral-900 md:text-4xl">
-                            Exploring Machine Intelligence Through Scientific Research
-                        </h2>
-                    </div>
-
-                    <div>
-                        <p class="leading-relaxed text-neutral-600">
-                            AMIL provides an independent environment for scientific inquiry and collaborative
-                            research in machine intelligence. We encourage aspiring researchers to explore ideas,
-                            investigate challenging problems, and develop their research capabilities.
-                        </p>
-                        <a href="./about.html"
-                            class="amil-text-primary mt-6 inline-flex items-center gap-2 font-semibold hover:underline">
-                            Learn More About AMIL <span aria-hidden="true">&rarr;</span>
-                        </a>
-
-                        <div class="mt-8 border-t border-neutral-200 pt-5">
-                            <p class="text-[0.68rem] font-bold uppercase tracking-[0.2em] text-neutral-500">
-                                Founders
-                            </p>
-                            <p class="mt-2 text-sm font-semibold text-neutral-900">
-                                Riasad Alvi <span class="font-normal text-neutral-500">&amp;</span> Sheikh Tanvir Ahmed
-                            </p>
+                <div class="mx-auto max-w-4xl">
+                    <h2 class="text-2xl font-bold text-neutral-900">News</h2>
+                    <div class="amil-news-list mt-6">
+                        <div class="amil-news-item">
+                            <span class="amil-news-date">Oct 6, 2026</span>
+                            <span class="amil-news-text">
+                                Paper accepted to the NeurIPS 2026 Workshop on AIWILD.
+                            </span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Research areas -->
-        <section class="amil-bg-light py-16 md:py-20">
+        <!-- Selected Publications -->
+        <section id="selected-publications" class="bg-white py-16 md:py-20">
             <div class="amil-container">
-                <div class="mx-auto mb-12 max-w-3xl text-center">
-                    <p class="eyebrow amil-text-primary mb-3">What We Explore</p>
-                    <h2 class="text-3xl font-bold text-neutral-900 md:text-4xl">Research Areas</h2>
-                    <p class="mt-5 leading-relaxed text-neutral-600">
-                        Our research explores different areas of machine intelligence, with an emphasis on
-                        developing effective methods and addressing practical scientific challenges.
-                    </p>
-                </div>
-
-                <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                    <article class="amil-card flex flex-col p-7">
-                        <h3 class="text-xl font-bold">Machine Learning</h3>
-                        <p class="mt-3 flex-1 text-neutral-600">
-                            Exploring learning algorithms, representation learning, and methods for effective model
-                            development.
-                        </p>
-                        <a href="#" class="amil-text-primary mt-6 font-semibold hover:underline">Explore
-                            Research &rarr;</a>
-                    </article>
-
-                    <article class="amil-card flex flex-col p-7">
-                        <h3 class="text-xl font-bold">Deep Learning</h3>
-                        <p class="mt-3 flex-1 text-neutral-600">
-                            Investigating neural network architectures, learning strategies, and reliable model
-                            development.
-                        </p>
-                        <a href="#" class="amil-text-primary mt-6 font-semibold hover:underline">Explore
-                            Research &rarr;</a>
-                    </article>
-
-                    <article class="amil-card flex flex-col p-7">
-                        <h3 class="text-xl font-bold">Computer Vision</h3>
-                        <p class="mt-3 flex-1 text-neutral-600">
-                            Studying visual understanding, image analysis, and intelligent perception systems.
-                        </p>
-                        <a href="#" class="amil-text-primary mt-6 font-semibold hover:underline">Explore
-                            Research &rarr;</a>
-                    </article>
-
-                    <article class="amil-card flex flex-col p-7">
-                        <h3 class="text-xl font-bold">Medical AI</h3>
-                        <p class="mt-3 flex-1 text-neutral-600">
-                            Exploring AI methods for medical imaging, healthcare data analysis, and related scientific
-                            applications.
-                        </p>
-                        <a href="#" class="amil-text-primary mt-6 font-semibold hover:underline">Explore
-                            Research &rarr;</a>
-                    </article>
-
-                    <article class="amil-card flex flex-col p-7">
-                        <h3 class="text-xl font-bold">Efficient AI</h3>
-                        <p class="mt-3 flex-1 text-neutral-600">
-                            Developing computationally efficient approaches that work under practical resource
-                            constraints.
-                        </p>
-                        <a href="#" class="amil-text-primary mt-6 font-semibold hover:underline">Explore
-                            Research &rarr;</a>
-                    </article>
-
-                    <article class="amil-card flex flex-col p-7">
-                        <h3 class="text-xl font-bold">Emerging AI Applications</h3>
-                        <p class="mt-3 flex-1 text-neutral-600">
-                            Exploring new research directions and applications across scientific and technical domains.
-                        </p>
-                        <a href="#" class="amil-text-primary mt-6 font-semibold hover:underline">Explore
-                            Research &rarr;</a>
-                    </article>
+                <div class="mx-auto max-w-4xl">
+                    <h2 class="text-2xl font-bold text-neutral-900">Selected Publications</h2>
+                    <div class="mt-8">
+                        <article class="amil-publication">
+                            <div class="amil-pub-thumb">
+                                <img src="./assets/images/publications/deny.png"
+                                    alt="DENY-LOCK overview diagram" width="480" height="197">
+                            </div>
+                            <div class="amil-pub-body">
+                                <p class="amil-pub-venue">NeurIPS 2026 Workshop [AIWILD]</p>
+                                <h3 class="amil-pub-title">
+                                    The Denial Illusion: Measuring Safety Failures After Agent Replanning
+                                </h3>
+                                <p class="amil-pub-authors">
+                                    <b>Riasad Alvi</b><sup>1</sup>
+                                </p>
+                                <p class="amil-pub-affil">
+                                    <sup>1</sup> United International University, Dhaka, Bangladesh
+                                </p>
+                                <p class="amil-pub-links">
+                                    <span class="amil-pub-pending">Paper</span>
+                                    <a href="https://alvi-uiu.github.io/DENY-LOCK/" target="_blank"
+                                        rel="noopener noreferrer">Project Page</a>
+                                </p>
+                            </div>
+                        </article>
+                    </div>
                 </div>
             </div>
         </section>
+    </main>
 
-
-        <!-- Join AMIL call to action -->
-        <section class="amil-bg-light py-16 md:py-20">
-            <div class="amil-container">
-                <div class="cta-panel px-7 py-12 text-center md:px-14 md:py-16">
-                    <p class="eyebrow mb-4 text-white/60">Become Part of AMIL</p>
-                    <h2 class="text-3xl font-bold text-white md:text-4xl">Interested in AI Research?</h2>
-                    <p class="mx-auto mt-5 max-w-2xl leading-relaxed text-white/70">
-                        We welcome aspiring researchers who are interested in scientific exploration,
-                        collaborative learning, and developing meaningful AI solutions.
-                    </p>
-                    <a href="./join.html"
-                        class="btn mt-8 border-white bg-white px-8 !text-[#171717] hover:!border-neutral-200 hover:!bg-neutral-200">
-                        Explore Opportunities
-                    </a>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact -->
+    <!-- Contact -->
         <section class="amil-bg-primary py-12 text-white">
             <div class="amil-container">
                 <div class="flex flex-col items-center justify-between gap-7 lg:flex-row">

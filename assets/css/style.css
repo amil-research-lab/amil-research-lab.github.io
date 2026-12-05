@@ -1393,3 +1393,139 @@ footer {
         display: none;
     }
 }
+
+
+/* =====================================================
+   15. Academic homepage
+   ===================================================== */
+
+.amil-news-list {
+    border-top: 1px solid var(--amil-border);
+}
+
+.amil-news-item {
+    display: flex;
+    align-items: baseline;
+    gap: 24px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--amil-border);
+}
+
+.amil-news-date {
+    flex: 0 0 104px;
+    color: var(--amil-text-subtle);
+    font-size: 0.85rem;
+    font-style: italic;
+    white-space: nowrap;
+}
+
+.amil-news-text {
+    color: var(--amil-text);
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+
+.amil-publication {
+    display: grid;
+    grid-template-columns: 238px minmax(0, 1fr);
+    column-gap: 28px;
+    align-items: center;
+    padding: 24px 0;
+    border-top: 1px solid var(--amil-border);
+    border-bottom: 1px solid var(--amil-border);
+}
+
+.amil-pub-thumb img {
+    display: block;
+    width: 232px;
+    height: 122px;
+    padding: 14px;
+    box-sizing: border-box;
+    object-fit: contain;
+    background: #FFFFFF;
+    border: 1px solid var(--amil-border);
+    box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.amil-pub-venue {
+    margin-bottom: 3px;
+    color: var(--amil-text-subtle);
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.amil-pub-title {
+    margin: 0;
+    color: var(--amil-text);
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.02em;
+}
+
+.amil-pub-authors {
+    margin-top: 8px;
+    color: var(--amil-text-muted);
+    font-size: 0.84rem;
+    line-height: 1.45;
+}
+
+.amil-pub-authors b {
+    color: var(--amil-text);
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.amil-pub-authors sup,
+.amil-pub-affil sup {
+    font-size: 0.7em;
+    line-height: 0;
+}
+
+.amil-pub-affil {
+    margin-top: 4px;
+    color: var(--amil-text-subtle);
+    font-size: 0.74rem;
+    line-height: 1.45;
+}
+
+.amil-pub-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin-top: 11px;
+    font-size: 0.84rem;
+    font-weight: 600;
+}
+
+.amil-pub-links a {
+    color: var(--amil-text);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.amil-pub-links a:hover {
+    color: var(--amil-text-muted);
+}
+
+.amil-pub-pending {
+    color: var(--amil-text-subtle);
+    font-weight: 500;
+}
+
+@media (max-width: 760px) {
+    .amil-news-item {
+        flex-direction: column;
+        gap: 3px;
+    }
+
+    .amil-news-date {
+        flex: 0 0 auto;
+    }
+
+    .amil-publication {
+        grid-template-columns: 1fr;
+        row-gap: 16px;
+    }
+}
