@@ -52,7 +52,7 @@ if (copyButton && copyMessage) {
 
         copyMessageTimer = window.setTimeout(() => {
             copyMessage.classList.remove("is-visible");
-        }, 2000);
+        }, 1000);
     }
 
     copyButton.addEventListener("click", async () => {

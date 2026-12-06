@@ -1396,7 +1396,7 @@ footer {
     min-height: 1.2rem;
     opacity: 0;
     transform: translateY(3px);
-    transition: opacity 170ms ease, transform 170ms ease;
+    transition: opacity 140ms ease, transform 140ms ease;
     pointer-events: none;
 }
 
