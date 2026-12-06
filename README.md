@@ -181,6 +181,7 @@ This folder is a Git repository. Tagged restore points:
 - `v37-remove-copy-status` — copied-status text removed; the badge alone confirms the copy
 - `v38-cache-busted-assets` — versioned CSS/JS URLs so the copy animation cannot be lost to a stale script cache
 - `v39-restore-copy-status` — copied-status line restored with its one-second auto-hide
+- `v40-under-review-publications` — RESOLUTE and SkillWarden added under a separate Under review section
 
 Useful commands:
 
