@@ -12,36 +12,20 @@ const copyMessage = document.getElementById("copyMessage");
 
 if (copyButton && copyMessage) {
     const emailBox = document.querySelector(".contact-email");
-    let emailShutter = null;
     let copyMessageTimer = null;
+    let copyFeedbackTimer = null;
 
-    if (emailBox && (!window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
-        emailShutter = document.createElement("span");
-        emailShutter.className = "email-shutter";
-        emailShutter.setAttribute("aria-hidden", "true");
-        emailShutter.innerHTML = `
-            <span class="email-shutter-pane"></span>
-            <span class="email-shutter-mark">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
-                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M4.5 12.5 9.5 17.5 19.5 6.5"></path>
-                </svg>
-            </span>
-        `;
-        emailBox.appendChild(emailShutter);
+    function playCopyFeedback() {
+        if (!emailBox) return;
 
-        emailBox.addEventListener("animationend", (event) => {
-            if (event.animationName === "email-shutter-cycle") {
-                emailBox.classList.remove("is-shuttering");
-            }
-        });
-    }
-
-    function playEmailShutter() {
-        if (!emailBox || !emailShutter) return;
-        emailBox.classList.remove("is-shuttering");
+        window.clearTimeout(copyFeedbackTimer);
+        emailBox.classList.remove("is-copying");
         void emailBox.offsetWidth;
-        emailBox.classList.add("is-shuttering");
+        emailBox.classList.add("is-copying");
+
+        copyFeedbackTimer = window.setTimeout(() => {
+            emailBox.classList.remove("is-copying");
+        }, 900);
     }
 
     function showCopyMessage(text) {
@@ -56,7 +40,7 @@ if (copyButton && copyMessage) {
     }
 
     copyButton.addEventListener("click", async () => {
-        playEmailShutter();
+        playCopyFeedback();
         const email = "ami.lab.research@gmail.com";
 
         try {

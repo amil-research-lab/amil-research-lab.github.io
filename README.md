@@ -177,6 +177,7 @@ This folder is a Git repository. Tagged restore points:
 - `v33-fast-copy-animation` — copy-email confirmation shortened to 420ms with a smooth fade-out
 - `v34-copy-message-autohide` — copied status fades out without shifting layout
 - `v35-brief-copy-toast` — copied status visible for 1 second
+- `v36-modern-copy-feedback` — sheen sweep and spring check badge replace the shutter
 
 Useful commands:
 
