@@ -1358,6 +1358,19 @@ footer {
     stroke-dashoffset: 0;
 }
 
+#copyMessage {
+    min-height: 1.2rem;
+    opacity: 0;
+    transform: translateY(3px);
+    transition: opacity 140ms ease, transform 140ms ease;
+    pointer-events: none;
+}
+
+#copyMessage.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 #copyEmailButton {
     transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -1378,6 +1391,10 @@ footer {
 
     #copyEmailButton {
         transition: none;
+    }
+
+    #copyMessage {
+        transform: none;
     }
 }
 

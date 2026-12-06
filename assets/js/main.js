@@ -8,25 +8,48 @@ if (currentYear) {
 
 // Copy the AMIL contact email
 const copyButton = document.getElementById("copyEmailButton");
+const copyMessage = document.getElementById("copyMessage");
 
 if (copyButton) {
     const emailBox = document.querySelector(".contact-email");
+    let copyMessageTimer = null;
     let copyFeedbackTimer = null;
 
-    copyButton.addEventListener("click", () => {
-        if (emailBox) {
-            window.clearTimeout(copyFeedbackTimer);
+    function playCopyFeedback() {
+        if (!emailBox) return;
+
+        window.clearTimeout(copyFeedbackTimer);
+        emailBox.classList.remove("is-copying");
+        void emailBox.offsetWidth;
+        emailBox.classList.add("is-copying");
+
+        copyFeedbackTimer = window.setTimeout(() => {
             emailBox.classList.remove("is-copying");
-            void emailBox.offsetWidth;
-            emailBox.classList.add("is-copying");
+        }, 900);
+    }
 
-            copyFeedbackTimer = window.setTimeout(() => {
-                emailBox.classList.remove("is-copying");
-            }, 900);
-        }
+    function showCopyMessage(text) {
+        if (!copyMessage) return;
 
-        if (navigator.clipboard) {
-            navigator.clipboard.writeText("ami.lab.research@gmail.com").catch(() => {});
+        window.clearTimeout(copyMessageTimer);
+
+        copyMessage.textContent = text;
+        copyMessage.classList.add("is-visible");
+
+        copyMessageTimer = window.setTimeout(() => {
+            copyMessage.classList.remove("is-visible");
+        }, 1000);
+    }
+
+    copyButton.addEventListener("click", async () => {
+        playCopyFeedback();
+        const email = "ami.lab.research@gmail.com";
+
+        try {
+            await navigator.clipboard.writeText(email);
+            showCopyMessage("Email address copied.");
+        } catch (error) {
+            showCopyMessage(`Copy this email address: ${email}`);
         }
     });
 }

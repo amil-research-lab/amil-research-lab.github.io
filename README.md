@@ -180,6 +180,7 @@ This folder is a Git repository. Tagged restore points:
 - `v36-modern-copy-feedback` — sheen sweep and spring check badge replace the shutter
 - `v37-remove-copy-status` — copied-status text removed; the badge alone confirms the copy
 - `v38-cache-busted-assets` — versioned CSS/JS URLs so the copy animation cannot be lost to a stale script cache
+- `v39-restore-copy-status` — copied-status line restored with its one-second auto-hide
 
 Useful commands:
 
