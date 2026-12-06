@@ -190,6 +190,7 @@ This folder is a Git repository. Tagged restore points:
 - `v46-medium-blur-review-figures` — blur softened to a medium level; layout visible, text unreadable
 - `v47-pixelated-review-figures` — blur removed; 48px pixelated previews keep the layout but no readable text
 - `v48-low-res-review-previews` — pixelation removed; soft 96px previews keep the layout without readable text
+- `v49-slightly-sharper-previews` — under-review previews raised to 144px
 
 Useful commands:
 
