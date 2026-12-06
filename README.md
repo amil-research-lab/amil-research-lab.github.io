@@ -193,6 +193,7 @@ This folder is a Git repository. Tagged restore points:
 - `v49-slightly-sharper-previews` — under-review previews raised to 144px
 - `v50-student-research-assistant` — role renamed from Research Assistant (Machine Intelligence)
 - `v51-research-assistant-student` — role renamed to Research Assistant(Student)
+- `v52-research-assistant` — role simplified to Research Assistant
 
 Useful commands:
 
