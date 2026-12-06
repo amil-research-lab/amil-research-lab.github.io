@@ -13,6 +13,7 @@ const copyMessage = document.getElementById("copyMessage");
 if (copyButton && copyMessage) {
     const emailBox = document.querySelector(".contact-email");
     let emailShutter = null;
+    let copyMessageTimer = null;
 
     if (emailBox && (!window.matchMedia || !window.matchMedia("(prefers-reduced-motion: reduce)").matches)) {
         emailShutter = document.createElement("span");
@@ -43,18 +44,27 @@ if (copyButton && copyMessage) {
         emailBox.classList.add("is-shuttering");
     }
 
+    function showCopyMessage(text) {
+        window.clearTimeout(copyMessageTimer);
+
+        copyMessage.textContent = text;
+        copyMessage.classList.add("is-visible");
+
+        copyMessageTimer = window.setTimeout(() => {
+            copyMessage.classList.remove("is-visible");
+        }, 2000);
+    }
+
     copyButton.addEventListener("click", async () => {
         playEmailShutter();
         const email = "ami.lab.research@gmail.com";
 
         try {
             await navigator.clipboard.writeText(email);
-            copyMessage.textContent = "Email address copied.";
+            showCopyMessage("Email address copied.");
         } catch (error) {
-            copyMessage.textContent = `Copy this email address: ${email}`;
+            showCopyMessage(`Copy this email address: ${email}`);
         }
-
-        copyMessage.classList.remove("hidden");
     });
 }
 

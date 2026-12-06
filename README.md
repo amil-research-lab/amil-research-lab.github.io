@@ -175,6 +175,7 @@ This folder is a Git repository. Tagged restore points:
 - `v31-publications-page` — dedicated Publications page; People intro removed
 - `v32-about-rewrite` — homepage About copy rewritten
 - `v33-fast-copy-animation` — copy-email confirmation shortened to 420ms with a smooth fade-out
+- `v34-copy-message-autohide` — copied status fades out after 2 seconds without shifting layout
 
 Useful commands:
 
