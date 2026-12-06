@@ -189,6 +189,7 @@ This folder is a Git repository. Tagged restore points:
 - `v45-blurred-review-figures` — figures heavily blurred and cache-busted so methodology is unreadable
 - `v46-medium-blur-review-figures` — blur softened to a medium level; layout visible, text unreadable
 - `v47-pixelated-review-figures` — blur removed; 48px pixelated previews keep the layout but no readable text
+- `v48-low-res-review-previews` — pixelation removed; soft 96px previews keep the layout without readable text
 
 Useful commands:
 
