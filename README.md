@@ -185,6 +185,7 @@ This folder is a Git repository. Tagged restore points:
 - `v41-under-review-label` — venue line simplified to Under review
 - `v42-low-res-review-figures` — under-review methodology figures downsampled and blurred
 - `v43-plain-author-names` — Riasad Alvi no longer bold/underlined; all author names share one style
+- `v44-very-low-res-figures` — under-review methodology figures reduced to 120px previews
 
 Useful commands:
 
