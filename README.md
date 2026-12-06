@@ -174,6 +174,7 @@ This folder is a Git repository. Tagged restore points:
 - `v30-simple-nav` — Research and Publications dropdowns removed
 - `v31-publications-page` — dedicated Publications page; People intro removed
 - `v32-about-rewrite` — homepage About copy rewritten
+- `v33-fast-copy-animation` — copy-email confirmation shortened to 420ms with a smooth fade-out
 
 Useful commands:
 
