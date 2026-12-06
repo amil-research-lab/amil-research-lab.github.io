@@ -184,6 +184,7 @@ This folder is a Git repository. Tagged restore points:
 - `v40-under-review-publications` — RESOLUTE and SkillWarden added under a separate Under review section
 - `v41-under-review-label` — venue line simplified to Under review
 - `v42-low-res-review-figures` — under-review methodology figures downsampled and blurred
+- `v43-plain-author-names` — Riasad Alvi no longer bold/underlined; all author names share one style
 
 Useful commands:
 
