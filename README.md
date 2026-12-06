@@ -187,6 +187,7 @@ This folder is a Git repository. Tagged restore points:
 - `v43-plain-author-names` — Riasad Alvi no longer bold/underlined; all author names share one style
 - `v44-very-low-res-figures` — under-review methodology figures reduced to 120px previews
 - `v45-blurred-review-figures` — figures heavily blurred and cache-busted so methodology is unreadable
+- `v46-medium-blur-review-figures` — blur softened to a medium level; layout visible, text unreadable
 
 Useful commands:
 
