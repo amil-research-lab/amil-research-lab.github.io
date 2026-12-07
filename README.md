@@ -196,6 +196,7 @@ This folder is a Git repository. Tagged restore points:
 - `v52-research-assistant` — role simplified to Research Assistant
 - `v53-advisors` — Prof. Dr. Dewan Md. Farid and Dr. Md. Suzauddola added to the Advisors section
 - `v54-team-consistency` — advisor cards shortened and evened out; redundant section intros removed; advisor name simplified to Dr. Dewan Md. Farid
+- `v55-advisor-title-format` — advisor titles set to "Professor- Dept. of CSE" and "Assistant Professor- Dept. of CSE"; director line added
 
 Useful commands:
 
