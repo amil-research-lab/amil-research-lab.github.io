@@ -35,9 +35,9 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 
 ## Placeholders
 
-- **Founder portraits** — `founder-riasad.png` and `founder-tanvir.png` are monogram placeholders. Replace with real portrait files at the same paths.
+- **Founder portraits** — `founder-riasad.jpg` and `founder-tanvir.jpg` are the real founder photos.
 - **Team profiles** — Advisors, Senior Research Fellows, and Research Assistants each have three placeholder profile cards. Founders shows only the two named founders. Replace `profile-placeholder.png` and the card labels when real details are available.
-- **Email** — the official contact address is **ami.lab.research@gmail.com**. It is used in the contact strips, footer contact links, founder cards and the copy-email button. If it changes, update the displayed links and the copy constant in `assets/js/main.js`.
+- **Email** — the official contact address is **ami.lab.research@gmail.com**. It is used in the contact strips, footer contact links and the copy-email button. If it changes, update the displayed links and the copy constant in `assets/js/main.js`.
 - **Links** — research, publication, login/dashboard, legal and personal links remain placeholders. Placeholder links do not jump to the top and close open menus.
 - **Recruitment data** — this is a client-side preview, not a production account system. No password is stored, no data is sent to a server, and the CV is not uploaded; only the applicant name, email and application field values are stored in `localStorage` (with the CV filename/size). A database and authentication backend are still required for real applications.
 - **Applicant login / dashboard** — not built yet; the related buttons remain placeholders.
@@ -93,8 +93,8 @@ assets/
     github-profile-icon.png
     profile-placeholder.png
     publications/deny.png
-    founder-riasad.png
-    founder-tanvir.png
+    founder-riasad.jpg
+    founder-tanvir.jpg
     source/
       logo-original.jpeg
       founder-riasad.svg
@@ -199,6 +199,7 @@ This folder is a Git repository. Tagged restore points:
 - `v55-advisor-title-format` — advisor titles set to "Professor- Dept. of CSE" and "Assistant Professor- Dept. of CSE"; director line added
 - `v57-unlink-advisor-names` — advisor names returned to plain text (profile links removed)
 - `v58-advisor-alignment` — title hyphen spacing fixed, advisor names linked again, portraits aligned on one line
+- `v59-founder-photos` — real Riasad and Tanvir portraits added; founder email links removed
 
 Useful commands:
 
