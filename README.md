@@ -194,6 +194,7 @@ This folder is a Git repository. Tagged restore points:
 - `v50-student-research-assistant` — role renamed from Research Assistant (Machine Intelligence)
 - `v51-research-assistant-student` — role renamed to Research Assistant(Student)
 - `v52-research-assistant` — role simplified to Research Assistant
+- `v53-advisors` — Prof. Dr. Dewan Md. Farid and Dr. Md. Suzauddola added to the Advisors section
 
 Useful commands:
 
