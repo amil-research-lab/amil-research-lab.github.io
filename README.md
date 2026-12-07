@@ -198,6 +198,7 @@ This folder is a Git repository. Tagged restore points:
 - `v54-team-consistency` — advisor cards shortened and evened out; redundant section intros removed; advisor name simplified to Dr. Dewan Md. Farid
 - `v55-advisor-title-format` — advisor titles set to "Professor- Dept. of CSE" and "Assistant Professor- Dept. of CSE"; director line added
 - `v57-unlink-advisor-names` — advisor names returned to plain text (profile links removed)
+- `v58-advisor-alignment` — title hyphen spacing fixed, advisor names linked again, portraits aligned on one line
 
 Useful commands:
 
