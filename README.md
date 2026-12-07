@@ -201,6 +201,7 @@ This folder is a Git repository. Tagged restore points:
 - `v58-advisor-alignment` — title hyphen spacing fixed, advisor names linked again, portraits aligned on one line
 - `v59-founder-photos` — real Riasad and Tanvir portraits added; founder email links removed
 - `v60-mentor-headings` — "Founders" renamed to "Founders & Mentors" and "Senior Research Fellows" to "Senior Research Mentors"
+- `v61-advisor-uiu` — advisor titles now include ", UIU"
 
 Useful commands:
 
