@@ -1047,6 +1047,12 @@ dialog::backdrop {
     color: rgba(34, 33, 29, .64);
     white-space: nowrap;
     pointer-events: none;
+    opacity: 1;
+    transition: opacity .25s ease;
+}
+
+.colophon.is-hidden {
+    opacity: 0;
 }
 
 /* --------------------------------------------------------------------------

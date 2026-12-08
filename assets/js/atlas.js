@@ -20,6 +20,7 @@
     var results = document.getElementById('results');
     var hint = document.getElementById('hint');
     var live = document.getElementById('live');
+    var colophon = document.querySelector('.colophon');
 
     var W = A.meta.w, H = A.meta.h, FRAME = A.meta.frame;
     var COUNT = A.meta.counts;
@@ -223,6 +224,8 @@
         svg.setAttribute('viewBox', (view.cx - vw / 2) + ' ' + (view.cy - vh / 2) + ' ' + vw + ' ' + vh);
         svg.setAttribute('preserveAspectRatio', 'none');
 
+        var atHome = view.k <= view.fit * 1.02 && !document.body.classList.contains('panel-open');
+        colophon.classList.toggle('is-hidden', !atHome);
         var g = Math.pow(clamp((view.k - 1.4) / 2.2, 0, 1), 1.2);
         gridPath.style.opacity = (.1 + g * .48).toFixed(3);
         var sb = clamp((view.k - .78) / .55, 0, 1);
