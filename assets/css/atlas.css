@@ -1041,16 +1041,12 @@ dialog::backdrop {
     bottom: 9px;
     transform: translateX(-50%);
     margin: 0;
-    font-size: 9px;
+    font-size: 8px;
     font-weight: 450;
-    letter-spacing: .06em;
-    color: rgba(34, 33, 29, .62);
+    letter-spacing: .05em;
+    color: rgba(34, 33, 29, .64);
     white-space: nowrap;
     pointer-events: none;
-    padding: 2px 7px;
-    border-radius: 3px;
-    background: rgba(246, 242, 233, .72);
-    box-shadow: 0 0 0 1px rgba(34, 33, 29, .07);
 }
 
 /* --------------------------------------------------------------------------
