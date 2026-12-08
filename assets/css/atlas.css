@@ -268,8 +268,8 @@ a { color: inherit; }
     left: 26px;
     top: 20px;
     display: grid;
-    grid-template-columns: 30px auto;
-    grid-template-areas: "mark title" ". stats";
+    grid-template-columns: 30px 1fr;
+    grid-template-rows: auto auto;
     column-gap: 12px;
     row-gap: 3px;
     align-items: center;
@@ -278,7 +278,9 @@ a { color: inherit; }
 }
 
 .masthead .mark {
-    grid-area: mark;
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    align-self: center;
     width: 30px;
     height: 30px;
     border-radius: 5px;
@@ -295,7 +297,8 @@ a { color: inherit; }
 }
 
 .masthead h1 {
-    grid-area: title;
+    grid-column: 2;
+    grid-row: 1;
     margin: 0;
     font-size: 19px;
     line-height: 1.1;
@@ -305,7 +308,8 @@ a { color: inherit; }
 }
 
 .masthead .stats {
-    grid-area: stats;
+    grid-column: 2;
+    grid-row: 2;
     margin: 2px 0 0;
     font-size: 10px;
     letter-spacing: .015em;
@@ -1066,6 +1070,11 @@ body.ready .sheet { opacity: 1; transform: none; }
 
 @media (min-width: 821px) and (max-width: 1200px) {
     body.panel-open .top-actions { display: none; }
+}
+
+@media (min-width: 1201px) and (max-width: 1500px) {
+    body.panel-open .ui-btn .label { display: none; }
+    body.panel-open .ui-btn { width: 34px; padding: 0; justify-content: center; }
 }
 
 @media (max-width: 1180px) {

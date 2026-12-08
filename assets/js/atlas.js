@@ -517,6 +517,7 @@
         var kTarget = Math.min(aw / (bw + 30), ah / (bh + 30));
         var cap = n.level === 0 ? 2.8 : n.level === 1 ? 4.6 : 4.8;
         kTarget = clamp(kTarget, Math.min(view.fit * 1.05, cap), cap);
+        if (n.level === 1) kTarget = Math.max(kTarget, rw < 821 ? 2.85 : 3.2);
         if (n.level === 2) kTarget = Math.max(kTarget, 4.2);
         var dx = left + aw / 2, dy = top + ah / 2;
         var cx = bcx - (dx - rw / 2) / kTarget;
@@ -548,6 +549,7 @@
     }
 
     function deselect() {
+        clearHover();
         selected = null;
         selectOutline.classList.remove('on');
         labels.forEach(function (l) { l.el.classList.remove('sel'); });
@@ -1011,6 +1013,15 @@
         zoomAt(rw / 2, rh / 2, 1 / 1.5); hasInteracted = true;
     });
     document.getElementById('zoomFit').addEventListener('click', function () {
+        hasInteracted = false;
+        fitView(false);
+    });
+
+    document.getElementById('homeBtn').addEventListener('click', function () {
+        clearHover();
+        clearSearch();
+        if (document.activeElement === input) input.blur();
+        if (document.body.classList.contains('panel-open') || selected) deselect();
         hasInteracted = false;
         fitView(false);
     });
