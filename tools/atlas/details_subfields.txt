@@ -1,0 +1,68 @@
+# name | good fit if | question 1 | question 2
+Algorithms | You reach for a proof before a benchmark and enjoy reducing a new problem to one you already know. | What is the strongest guarantee we can prove for this problem? | Which structural property makes it tractable?
+Complexity Theory | You like asking whether a problem is hard for a reason. | Which resources actually separate these problems? | Is the barrier fundamental or just a missing idea?
+Discrete Mathematics | You like counting, extremal examples, and arguments that work on all structures at once. | Which extremal configuration forces the property? | Can a probabilistic argument prove existence?
+Optimization & Economics | You like decisions where constraints and incentives both matter. | Which constraints make the optimum computable? | What rule makes truthful behavior rational?
+Information & Coding | You like limits: how few bits are needed, and how much noise can be corrected. | What is the capacity of this channel? | How much redundancy buys reliable decoding?
+Programming Language Theory | You want to know precisely what a program means before running it. | Which properties can a type system guarantee? | What does this program do in every possible execution?
+Compilers & Program Analysis | You like the distance between readable source and fast machine code. | Which optimization is safe under this language semantics? | What can static analysis prove without running the program?
+Software Engineering | You care why real codebases fail and which practices actually help. | Which test would have caught this failure? | How do we measure whether a practice works?
+Formal Methods & Verification | You want a machine-checked argument, not a convincing example. | What specification captures the property we need? | Which abstraction makes the proof tractable?
+Developer Experience | You notice when a tool helps or gets in the way. | Where does friction cost the most time? | Which interface makes the right action easy?
+Computer Architecture | You like making the hardware-software boundary faster, cheaper, or safer. | Where does the cycle or the byte actually go? | Which specialization pays for its area and power?
+Operating Systems | You want to control the machine directly and make many programs coexist. | How do we isolate this program from the rest? | Which scheduling policy meets the latency budget?
+Distributed Systems | You enjoy reasoning about failures and partial information across machines. | What can be guaranteed when the network partitions? | Which replication protocol survives this failure?
+Computer Networks | You like protocols, traffic, and measuring what the network is really doing. | Where is the congestion actually forming? | Which protocol behavior survives a lossy path?
+High-Performance Computing | You like squeezing parallel machines and measuring where the time goes. | How well does this algorithm scale to thousands of cores? | What limits performance: memory, communication, or compute?
+Database Systems | You like declarative queries and the engines that make them fast and safe. | How do we answer this query without scanning everything? | Which isolation level does this workload need?
+Data Mining | You like finding structure that nobody wrote down. | Is this pattern real or an artifact of the sample? | Which representation makes the structure visible?
+Information Retrieval | You care what a person actually needs, not just whether the words match. | What makes this result relevant to this query? | How do we evaluate ranking without fooling ourselves?
+Knowledge Representation | You like making facts machine-readable and reasoning over them. | What vocabulary captures this domain without ambiguity? | Which inference is sound and still useful?
+Data Engineering | You like making messy data trustworthy and reproducible. | Where did this value come from? | How do we detect drift before it breaks a model?
+Learning Theory | You want to know why learning works, not only that it does. | Why does this model generalize from finite data? | Which assumption makes the bound meaningful?
+Deep Learning Architectures | You like matching a network's inductive bias to the data. | Which inductive bias does this architecture encode? | What can this network represent that a simpler one cannot?
+Reinforcement Learning | You like consequences: decisions now changing what is possible later. | How do we credit the right action for a delayed reward? | When is offline data enough to improve a policy?
+Generative Models | You want to learn a distribution, not just a decision boundary. | How do we trade sample quality against likelihood? | Which failure mode does this generative objective hide?
+Optimization for Learning | You want training to converge for reasons you can explain. | Why does this optimizer converge on this landscape? | Where does the memory or communication cost go?
+Trustworthy ML | You want models that fail visibly, fairly, and within known limits. | What happens under distribution shift or attack? | Can we explain this prediction without inventing a story?
+Efficient ML | You like the engineering constraint: same behavior, less compute. | Which computation can we remove without changing the answer? | What is the real cost of this efficiency gain?
+Natural Language Processing | You like ambiguity, structure, and the gap between text and meaning. | What linguistic structure does this task require? | How do we know the extracted fact is correct?
+Large Language Models | You want to understand and steer the models that now dominate language. | What did pretraining actually teach the model? | How do we evaluate reasoning rather than fluency?
+Speech & Audio | You like signals, acoustics, and language that arrives as sound. | Which acoustic cues survive noise and accents? | How do we synthesize speech that sounds natural?
+Machine Translation | You like that meaning survives a change of language, mostly. | What is lost when we translate this sentence? | How do we evaluate translation beyond word overlap?
+Dialogue & Agents | You like systems that must act over turns, not answer once. | How does the system recover from a misunderstanding? | When should the agent ask rather than guess?
+Image Understanding | You want to recover semantics from pixels and know where they are. | What does the model see that a person would miss? | How does performance change under occlusion or shift?
+3D Vision | You like geometry, cameras, and reconstructing a scene from views. | How much geometry can we recover from these images? | Which ambiguity remains without another view?
+Video & Motion | You like time: tracking what changes and what persists. | How do we represent motion over long sequences? | What makes a generated video physically plausible?
+Rendering | You like light, materials, and making an image that computes correctly. | Which light transport matters at this scale? | How do we approximate it without visible error?
+Geometry & Simulation | You like shapes that can be modeled, moved, and manufactured. | What representation keeps this shape editable? | Which physical effect must the simulation preserve?
+Computational Photography | You like cameras as computational systems, not just lenses. | What can multiple measurements reveal that one image cannot? | Where does the imaging pipeline lose information?
+Robot Learning | You want learned behavior that survives real hardware. | Which demonstration teaches the right invariances? | Why does the policy fail outside simulation?
+Perception & State Estimation | You like fusing noisy sensors into one usable belief. | How certain is the robot about where it is? | Which sensor fails first in this environment?
+Control & Planning | You like constraints, stability, and choosing actions with guarantees. | Is this plan feasible under the real dynamics? | What guarantee survives model error?
+Manipulation & Locomotion | You like contact, balance, and the messy physics of the real world. | What contact strategy makes this grasp stable? | How does the body recover from a slip?
+Multi-Robot Systems | You like coordination when every robot sees only part of the world. | How does the team agree with limited communication? | Which failure mode fragments the swarm?
+Human-Robot Interaction | You care whether a robot is safe, legible, and welcome around people. | Does the person understand what the robot will do next? | How do we measure trust without overtrusting?
+Cryptography | You like adversarial guarantees built from hard problems. | What assumption does this scheme actually rely on? | Which attack model does the proof cover?
+Systems & Network Security | You like finding the layer where trust breaks and fixing it there. | What is the attacker's starting position? | Which isolation boundary fails first?
+Software Security | You like code paths that crash in exactly the wrong way. | Can this input reach the vulnerable operation? | What fix removes the class, not just the instance?
+Privacy | You care what a release reveals, not only what it contains. | What can an adversary infer from this output? | How much utility does the privacy guarantee cost?
+Adversarial ML | You like probing learned systems for failure modes their designers missed. | Which perturbation survives the preprocessing? | Does the defense hold under an adaptive attack?
+Usable Security | You care whether real people can follow the security advice. | Where does the secure path cost more effort? | Which warning actually changes behavior?
+Interaction Design | You care how a system feels over minutes, not just what it does. | Who is this interaction designed for? | What breaks when the context changes?
+Accessibility | You want computing to work for bodies and senses beyond the default. | Which barrier appears first for this user? | Does the adaptation work with existing tools?
+CSCW & Social Computing | You like watching coordination succeed or fail in real groups. | Where does the group lose context? | Which design changes the social dynamics?
+Ubiquitous Computing | You like computing that disappears into places, objects, and days. | What can the system infer without asking? | How does it stay useful outside the lab?
+Human-AI Interaction | You want people to work with imperfect models without losing agency. | How does the interface set the right expectations? | When should the person override the model?
+Computing Education | You want to know why beginners get stuck. | Which misconception blocks this concept? | Does the intervention help beyond the study?
+Scientific Computing | You like numerical methods that respect the physics and the error. | How accurate is this simulation, and at what cost? | Which discretization preserves the invariant?
+Computational Biology | You like algorithms shaped by biological data and constraints. | What biological signal survives the noise? | Which model assumption is biologically plausible?
+Computational Neuroscience | You want to explain brain computation with models that make predictions. | What does this neural representation encode? | Which measurement can falsify the model?
+Quantum Computing | You like computational limits that change when information is quantum. | Which speedup survives error correction? | What resource makes this algorithm quantum?
+Computational Social Science | You like measuring society at a scale no survey can reach. | What does this digital trace actually measure? | Which population is missing from the data?
+Digital Humanities | You like computation that serves historical and cultural questions. | What does distant reading reveal that close reading misses? | Whose archive is absent from the corpus?
+AI Ethics & Governance | You want to turn principles into decisions people can contest. | Who is accountable when this system harms someone? | Which governance mechanism has teeth?
+Fairness & Equity | You care how technical choices distribute benefit and harm. | Which fairness criterion fits this context? | Who is missing from the evaluation?
+Technology Policy | You like the rules, institutions, and incentives around computing. | What should be regulated, and at what level? | Who has standing in this decision?
+Sustainability | You want the energy bill to be part of the design. | What is the full life-cycle cost of this system? | Where can computation reduce more emissions than it creates?
+Science of Science | You want to know whether the research enterprise rewards the right things. | What does this metric actually reward? | Why does this result fail to reproduce?

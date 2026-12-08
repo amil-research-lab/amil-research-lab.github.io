@@ -1,2 +1,8 @@
 .DS_Store
 Thumbs.db
+
+# Research Atlas build proofs
+tools/atlas/preview.html
+tools/atlas/report.txt
+tools/atlas/preview.png
+tools/atlas/__pycache__/

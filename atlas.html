@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1A1A18">
+    <meta name="color-scheme" content="light">
+
+    <title>The Map of Computer Science · Research Atlas</title>
+    <meta name="description"
+        content="An interactive map of computer science for new researchers: twelve fields, sixty-seven subfields and 263 specialisms, arranged by how they relate. No papers, no rankings.">
+
+    <meta property="og:title" content="The Map of Computer Science · Research Atlas">
+    <meta property="og:description"
+        content="A map of computer science: fields, subfields and specialisms, arranged by how they relate.">
+    <meta property="og:type" content="website">
+
+    <link rel="icon" type="image/png" sizes="512x512" href="./assets/images/favicon-circle.png">
+    <link rel="stylesheet" href="./assets/css/atlas.css?v=2">
+</head>
+
+<body>
+
+    <main class="sheet" id="sheet" aria-label="The Research Atlas">
+        <div class="map-wrap" id="mapWrap" tabindex="0"
+            aria-label="Interactive map of computer science. Drag to pan, scroll to zoom, or use the search box.">
+            <svg id="map" xmlns="http://www.w3.org/2000/svg" role="img"
+                aria-label="A map of twelve computer science fields, divided into subfields and specialisms."></svg>
+            <div class="labels" id="labels" aria-hidden="true"></div>
+        </div>
+
+        <!-- Masthead -->
+        <header class="masthead">
+            <span class="mark" aria-hidden="true">
+                <img src="./assets/images/logo-mark.png" alt="">
+            </span>
+            <h1>The Map of Computer Science</h1>
+            <p class="stats" id="statLine">12 fields · 67 subfields · 263 specialisms</p>
+        </header>
+
+        <!-- Search -->
+        <div class="search" role="search">
+            <div class="search-box">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    aria-hidden="true">
+                    <circle cx="10.5" cy="10.5" r="6.5"></circle>
+                    <path d="m16 16 4.5 4.5"></path>
+                </svg>
+                <input id="q" type="text" placeholder="Search the map" autocomplete="off"
+                    spellcheck="false" role="combobox" aria-label="Search the map" aria-expanded="false"
+                    aria-controls="results">
+                <button class="clear" type="button" aria-label="Clear search">&times;</button>
+            </div>
+            <div class="results" id="results" role="listbox" aria-label="Search results"></div>
+        </div>
+
+        <!-- Top actions -->
+        <div class="top-actions">
+            <button class="ui-btn" id="indexBtn" type="button" aria-label="Open the index">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"></path>
+                </svg>
+                <span class="label">Index</span>
+            </button>
+            <button class="ui-btn" id="helpBtn" type="button" aria-label="Open the reader's guide">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="M9.6 9a2.5 2.5 0 0 1 4.9.7c0 1.7-2.5 2-2.5 3.6M12 17h.01"></path>
+                </svg>
+                <span class="label">Guide</span>
+            </button>
+        </div>
+
+        <!-- Legend -->
+        <div class="legend" aria-hidden="true">
+            <span class="item"><span class="sample domain"></span><span class="t">Field</span></span>
+            <span class="item"><span class="sample sub"></span><span class="t">Subfield</span></span>
+            <span class="item"><span class="sample leaf"></span><span class="t">Specialism</span></span>
+        </div>
+
+        <!-- Zoom controls -->
+        <div class="zoom" role="group" aria-label="Map controls">
+            <button id="zoomIn" type="button" aria-label="Zoom in">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <path d="M12 5v14M5 12h14"></path>
+                </svg>
+            </button>
+            <button id="zoomOut" type="button" aria-label="Zoom out">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                    <path d="M5 12h14"></path>
+                </svg>
+            </button>
+            <button id="zoomFit" type="button" aria-label="Fit the whole map">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M9 4H4v5M15 4h5v5M15 20h5v-5M9 20H4v-5"></path>
+                </svg>
+            </button>
+            <button id="fullBtn" type="button" aria-label="Toggle full screen">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div class="hint" id="hint" role="status"></div>
+        <p class="colophon">© Riasad Alvi</p>
+
+        <!-- Reading panel -->
+        <aside class="panel" id="panel" aria-label="About the selected region" aria-hidden="true">
+            <div class="panel-head">
+                <p class="panel-kicker"></p>
+                <h2></h2>
+                <button class="panel-close" id="panelClose" type="button" aria-label="Close panel">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6L6 18"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="panel-body" id="panelBody"></div>
+            <div class="panel-foot">
+                <button class="btn" id="copyLink" type="button">Copy link</button>
+                <button class="btn solid" id="zoomTo" type="button">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                        <circle cx="11" cy="11" r="6.5"></circle>
+                        <path d="m16 16 4 4M8 11h6M11 8v6"></path>
+                    </svg>
+                    Zoom to region
+                </button>
+            </div>
+        </aside>
+
+        <div class="tooltip" id="tooltip" role="status"></div>
+        <p class="sr-only" id="live" aria-live="polite"></p>
+    </main>
+
+    <!-- Index -->
+    <dialog id="indexDialog" aria-labelledby="indexTitle">
+        <div class="dialog-card">
+            <div class="dialog-head">
+                <div>
+                    <p class="kicker">Gazetteer</p>
+                    <h2 id="indexTitle">Index of the map</h2>
+                    <p>Every field, subfield and specialism on the sheet. Use it when you want the list rather than the geography.</p>
+                </div>
+                <span class="spacer"></span>
+                <button class="dialog-close" type="button" data-close aria-label="Close index">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6L6 18"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="dialog-tools">
+                <input id="indexFilter" type="text" placeholder="Filter the index" autocomplete="off" spellcheck="false"
+                    aria-label="Filter the index">
+                <span class="count" id="indexCount">263 specialisms</span>
+            </div>
+            <div class="ix-body" id="indexBody"></div>
+        </div>
+    </dialog>
+
+    <!-- Guide -->
+    <dialog id="helpDialog" aria-labelledby="helpTitle">
+        <div class="dialog-card" style="width:min(560px,94vw)">
+            <div class="dialog-head">
+                <div>
+                    <p class="kicker">Reader's guide</p>
+                    <h2 id="helpTitle">How to read the map</h2>
+                </div>
+                <span class="spacer"></span>
+                <button class="dialog-close" type="button" data-close aria-label="Close guide">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                        <path d="M6 6l12 12M18 6L6 18"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="help-body">
+                <p>The sheet is one map of computer science. Each territory is a <strong>field</strong>, each district
+                    inside it a <strong>subfield</strong>, and each small lot a <strong>specialism</strong>.</p>
+
+                <ol class="help-steps">
+                    <li><strong>Zoom in.</strong> Fields are visible first; subfields appear as you zoom, then specialisms.
+                        You can also click a region to open it.</li>
+                    <li><strong>Read the panel.</strong> Every region has a short note: what it is, where it sits, and what
+                        it connects to. Use the chips to move sideways through the map.</li>
+                    <li><strong>Search or use the index.</strong> Use the search box for a name or an alias
+                        (NLP, cybersecurity, quantum). The Index lists every name on the sheet.</li>
+                </ol>
+
+                <h3>Legend</h3>
+                <div class="help-legend">
+                    <span class="key"><span class="sw domain"></span> Field boundary</span>
+                    <span class="key"><span class="sw sub"></span> Subfield boundary</span>
+                    <span class="key"><span class="sw leaf"></span> Specialism</span>
+                </div>
+
+                <h3>What area means</h3>
+                <p>Area is room to read, not importance. Denser fields simply hold more specialisms. Nothing here is
+                    ranked, and no papers, authors, or venues are mapped.</p>
+
+                <p class="help-note">This is a navigational sketch, not a definitive taxonomy. Fields overlap, names
+                    differ between communities, and many researchers work between two territories. Use the map to find
+                    the questions, then follow the reading. Compiled 2026.</p>
+
+                <div class="help-actions">
+                    <button class="btn solid" type="button" data-open-index>Open the index</button>
+                    <button class="btn" type="button" id="helpSearch">Search the map</button>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <noscript>
+        <style>
+            .sheet { display: none; }
+            .nojs {
+                position: fixed; inset: 0; display: grid; place-items: center;
+                background: #F6F2E9; color: #22211D; padding: 30px; text-align: center;
+                font-family: system-ui, sans-serif;
+            }
+            .nojs div { max-width: 480px; }
+            .nojs h1 { font-size: 24px; margin: 0 0 10px; }
+            .nojs p { color: #5B564B; line-height: 1.6; }
+        </style>
+        <div class="nojs">
+            <div>
+                <h1>The Research Atlas</h1>
+                <p>This map needs JavaScript. Enable it in your browser to explore the fields, subfields, and
+                    specialisms of computer science.</p>
+            </div>
+        </div>
+    </noscript>
+
+    <script src="./assets/js/atlas-data.js?v=2"></script>
+    <script src="./assets/js/atlas.js?v=2"></script>
+</body>
+
+</html>

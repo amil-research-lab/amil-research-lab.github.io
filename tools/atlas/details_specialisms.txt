@@ -1,0 +1,264 @@
+# name | good fit if | question 1 | question 2
+Approximation Algorithms | You are satisfied by a provable ratio rather than only an exact answer. | How close to optimal can we guarantee? | Which hardness result caps the ratio we can hope for?
+Randomized Algorithms | You are comfortable using probability as an algorithmic tool. | When does randomness beat every deterministic method? | How do we remove randomness without losing the guarantee?
+Online & Streaming Algorithms | You like deciding with incomplete information and no second pass. | How little memory does an exact answer need? | What competitive ratio is possible against an offline optimum?
+Graph Algorithms | You see networks behind many problems and enjoy structural arguments. | Which graph structure makes the problem easy? | Can we answer the query faster than recomputing it?
+Circuit Complexity | You want to know what bounded-depth, bounded-fan-in computation can do. | Which functions require large circuits? | How do circuit lower bounds become algorithm lower bounds?
+Fine-Grained Complexity | You care about the exact exponent, not just polynomial versus exponential. | Is n² the true floor for this problem? | Which fine-grained assumptions are believable?
+Parameterized Complexity | You like confining exponential blow-up to a small parameter. | Which parameter makes the problem tractable? | When is there a kernel polynomial in k?
+Proof Complexity | You are interested in why theorems are hard to prove. | Which proof systems are separated by known examples? | Can a short proof always be found efficiently?
+Combinatorics | You like counting and extremal structures. | Which configuration forces the property? | How sharp is the bound?
+Graph Theory | You like connectivity, coloring, and the structure of networks. | Which minor or separator controls the graph? | When does a local condition imply a global one?
+Probabilistic Method | You like proving existence by showing a random object works. | What is the right random experiment? | How do we derandomize the existence proof?
+Combinatorial Optimization | You like the structure of discrete choices. | Which relaxation is tight enough to help? | What structure makes the polytope integral?
+Linear & Convex Optimization | You like tractable geometry and duality. | Which convex structure makes the problem solvable? | What does the dual tell us about the optimum?
+Integer Programming | You like indivisible decisions and the search that solves them. | Which formulation has the tightest relaxation? | How much branching is really necessary?
+Algorithmic Game Theory | You like the computational cost of strategic equilibrium. | How hard is it to find an equilibrium? | What happens when agents learn instead of optimize?
+Mechanism Design | You like designing rules that make truthful behavior rational. | What outcome is achievable without money? | Which incentive constraint binds?
+Information Theory | You like the limits of compression and communication. | How many bits can this channel carry reliably? | How much does feedback change the limit?
+Error-Correcting Codes | You like adding redundancy that survives real noise. | How many errors can this code correct? | Which decoder is both fast and near-optimal?
+Data Compression | You like representing the same information in fewer bits. | What structure can the compressor exploit? | Where is the rate-distortion trade-off?
+Network Coding | You like mixing packets in transit to increase throughput. | When does network coding beat routing? | What does decoding require at the receiver?
+Type Systems | You like rules that rule out whole classes of bugs before running. | Which invariant does this type preserve? | How expressive is the system before inference breaks?
+Operational Semantics | You like defining a language by its execution rules. | Which step is the primitive one? | How does the semantics handle undefined behavior?
+Program Logics | You like local reasoning that scales to a whole program. | What invariant survives the loop? | Which frame rule makes the proof modular?
+Effect Systems | You like tracking state, exceptions, and concurrency in the type. | Which effects must the type expose? | Can inference remain practical?
+Compiler Optimization | You like rewriting programs without changing their meaning. | Which optimization actually helps this workload? | When is the transformation legal?
+Static Analysis | You like reasoning about all executions at once. | Which abstraction is precise enough to be useful? | Where does the analysis report a false alarm?
+JIT & Runtime Systems | You like optimizing code while it is already running. | Which profile justifies compilation? | How does deoptimization stay correct?
+Program Synthesis | You like specifying intent and letting the machine write the code. | What specification is strong enough to pin the program down? | How do we search a huge program space efficiently?
+Software Testing | You like choosing inputs that reveal real failures. | Which input class is most likely to fail? | How do we know the oracle is right?
+Program Repair | You like tools that fix code, not just flag it. | Which patch is correct rather than merely passing? | How do we avoid overfitting to the tests?
+Empirical Software Engineering | You like evidence about how software is actually built. | What population does this sample represent? | Which confound could explain the effect?
+Software Evolution | You like how large systems change without collapsing. | Which dependency makes this change risky? | How do we measure architectural drift?
+Model Checking | You like exhaustive search for violations. | Which state abstraction keeps the search finite? | How do we explain the counterexample?
+Interactive Theorem Proving | You like building proofs one tactic at a time. | Which lemma makes the proof go through? | How much automation is trustworthy?
+Separation Logic | You like reasoning about heap memory and aliasing. | Which resource invariant describes the heap? | How does the logic scale to concurrency?
+Probabilistic Verification | You like proving guarantees about randomized systems. | Which probability bound is required? | How do we handle unbounded time?
+Version Control & CI | You like the machinery that keeps a team's changes from colliding. | Where does the pipeline hide its assumptions? | What makes a merge conflict expensive?
+Code Review | You like the human side of quality control. | Which comments change the code? | How does review affect knowledge sharing?
+API Design | You like interfaces that age well. | Which constraint belongs in the type? | What breaks when the API changes?
+AI-Assisted Programming | You like the new loop between a programmer and a model. | When does the suggestion look right but fail? | How do we measure productivity honestly?
+Processor Microarchitecture | You like instruction-level decisions that shape speed and power. | Which bottleneck limits this core? | How does speculation affect security?
+Memory Systems | You like the hierarchy that decides how fast compute feels. | Where is the cache miss coming from? | Which coherence protocol is worth its complexity?
+Hardware Accelerators | You like specialized silicon for stubborn workloads. | Which operation deserves custom hardware? | How do we keep the accelerator fed?
+Power & Thermal Management | You like the physical limits of fast chips. | Where does the energy actually go? | Which throttle policy preserves responsiveness?
+Kernel Design | You like the trusted core of an operating system. | Which resource needs protection? | How does the kernel stay responsive under load?
+Virtualization | You like isolation as an engineering primitive. | What must the hypervisor trap? | Where does virtualization cost performance?
+File Systems | You like durable names and crash consistency. | What happens if power fails during this write? | Which layout makes recovery fast?
+Real-Time Systems | You like meeting deadlines when late is wrong. | What is the worst-case execution time? | Which scheduling policy meets the deadline?
+Consensus & Replication | You like getting independent machines to agree. | What can be guaranteed under a partition? | Which failure detector does the protocol need?
+Fault Tolerance | You like systems that keep their promises when parts break. | Which failure model are we assuming? | How much redundancy is enough?
+Distributed Storage | You like replicated data that stays consistent and fast. | Where does the consistency cost appear? | What happens during rebalancing?
+Serverless Computing | You like the abstraction of code without servers. | Where does cold start dominate? | How do we share state across invocations?
+Network Protocols | You like the hidden rules that make different systems interoperate. | Which behavior must the protocol guarantee? | How does it react to loss and reordering?
+Data Center Networks | You like the plumbing of large compute clusters. | Where does the incast form? | Which topology lowers tail latency?
+Wireless Networks | You like communication over shared, noisy, mobile radio. | Which interference pattern limits throughput? | How does mobility change the schedule?
+Network Measurement | You like inferring what a network is really doing. | What can we infer from the outside? | Where does the measurement perturb the system?
+Parallel Algorithms | You like dividing work so many processors finish sooner. | How well does this algorithm scale? | What is the critical path?
+GPU Computing | You like massively parallel accelerators beyond graphics. | Which memory access pattern coalesces? | How do we keep thousands of threads busy?
+Exascale Systems | You like the operational edge of very large machines. | What fails at this scale? | How do we checkpoint without wasting time?
+Performance Modeling | You like predicting where time and energy go. | Which model explains the measured bottleneck? | What changes when the problem size grows?
+Query Processing | You like the gap between a query and a plan. | Which join order is cheapest? | Where does the optimizer guess wrong?
+Transaction Management | You like atomic, isolated concurrent operations. | Which isolation anomaly can this workload tolerate? | How does the system recover after a crash?
+Storage Engines | You like the craft of durable, fast storage. | Which access pattern does this layout favor? | How do we make writes durable and fast?
+Distributed Databases | You like consistency and partitioning across machines. | Which consistency model does the application need? | How do we rebalance without downtime?
+Pattern Mining | You like discovering frequent itemsets and substructures. | Is this pattern statistically surprising? | How do we avoid an explosion of trivial rules?
+Anomaly Detection | You like finding the rare event that does not fit. | What counts as normal here? | How do we evaluate a detector with few labels?
+Time-Series Mining | You like trends, seasonality, and change points. | Where does the regime change? | Which forecast horizon is honest?
+Graph Mining | You like finding structure in relationships. | Which motif is overrepresented? | How does the graph evolve over time?
+Ranking & Relevance | You like ordering results by what a person needs. | Which signal predicts relevance? | How do we handle queries with no good answer?
+Web Search | You like the engineering behind finding a page. | How do we keep the index fresh? | Which spam pattern defeats the ranker?
+Recommender Systems | You like predicting taste from behavior. | Which feedback is missing or biased? | How do we avoid a filter bubble?
+Search Evaluation | You like measuring relevance without fooling ourselves. | Which judgments represent the user? | How do we compare systems fairly?
+Knowledge Graphs | You like facts with edges. | Which relation is missing? | How do we resolve the same entity across sources?
+Ontologies | You like shared vocabularies that define concepts. | Which distinction belongs in the ontology? | How do we keep it usable by non-experts?
+Semantic Web | You like data that links itself across sources. | Which vocabulary makes this data reusable? | How do we trust a remote source?
+Automated Reasoning | You like machines that can draw conclusions. | Which inference rule is sound here? | How does the reasoner handle inconsistency?
+Data Integration | You like reconciling schemas and identities. | Which fields truly refer to the same thing? | How do we keep the mapping maintainable?
+Data Quality | You like detecting duplicates, drift, and impossible values. | Which constraint is violated first? | How do we measure quality over time?
+Data Provenance | You like recording where data came from. | What transformation produced this value? | How do we audit without slowing the pipeline?
+Data Markets | You like the economics and rules around data. | How do we value a dataset without leaking it? | Which contract protects the buyer and seller?
+Statistical Learning Theory | You want the assumptions behind generalization to be explicit. | Why does this hypothesis class generalize? | Which assumption is doing the work?
+Generalization Bounds | You like proving that training performance carries over. | How tight is the bound in practice? | Which complexity measure is the right one?
+Online Learning | You like learning and predicting in sequence. | What regret is achievable? | How do we adapt to adversarial data?
+Causal Inference | You like separating correlation from cause. | Which causal graph is identifiable? | What experiment would settle it?
+Convolutional Networks | You like architectures that exploit local structure. | Which invariance does the convolution encode? | When does the receptive field become the limit?
+Sequence Models | You like models that remember what came before. | What memory does the model need? | How does it handle long dependencies?
+Transformers | You like attention-based architectures across domains. | Which attention pattern matters? | How do we make it efficient at long context?
+Graph Neural Networks | You like learning when the data is a network. | How many hops does the model need? | What happens when the graph is noisy?
+Value-Based RL | You like reducing a decision to a value you can estimate. | Why does the value estimate diverge? | How do we explore without wasting samples?
+Policy Optimization | You like improving a policy from experience. | Which gradient estimate has the lowest variance? | How do we keep updates stable?
+Model-Based RL | You like planning inside a learned model. | How accurate must the model be to help? | When does planning beat model-free learning?
+Offline RL | You are comfortable learning without a simulator or a second chance to explore. | Which behavior policy generated the data? | How do we avoid overestimating unseen actions?
+Diffusion Models | You like reversing a gradual noising process. | How many steps are really needed? | Which guidance preserves diversity?
+Variational Autoencoders | You like latent spaces with a probabilistic story. | How tight is the variational bound? | What does the prior force on the latent space?
+Normalizing Flows | You like exact likelihoods through invertible maps. | Which transformation stays invertible and expressive? | What does the Jacobian cost?
+Autoregressive Models | You like generating one token or pixel at a time. | Which ordering is natural for this data? | How do we avoid exposure bias?
+Stochastic Optimization | You like gradient estimates from minibatches. | Which schedule keeps convergence stable? | How does batch size change the noise?
+Second-Order Methods | You want faster convergence and are willing to reason about curvature. | Which approximation captures the useful curvature? | When does it beat a well-tuned first-order method?
+Distributed Training | You like the systems problem behind large-scale training. | Where does communication dominate? | How do we keep replicas consistent?
+Implicit Differentiation | You like gradients through nested optimization. | What is the adjoint of this solution map? | How do we avoid unrolling the solver?
+Adversarial Robustness | You like defenses that hold under a determined attack. | Which threat model is realistic? | Does the defense survive an adaptive attack?
+Fairness in ML | You like measuring and mitigating unequal outcomes. | Which fairness definition fits this decision? | Who is harmed by the trade-off?
+Uncertainty & Calibration | You want a model that can say it does not know. | Is the uncertainty epistemic or aleatoric? | Does the confidence survive shift?
+Interpretability | You like explaining why a model produced an output. | Is the explanation faithful to the model? | Would a person act differently after seeing it?
+Quantization & Pruning | You like shrinking models while preserving behavior. | Which weights can be removed? | Where does accuracy actually drop?
+Knowledge Distillation | You like training a small model to imitate a large one. | What should the student copy? | When does the teacher mislead?
+Federated Learning | You like learning that never centralizes the data. | How do we handle heterogeneous clients? | What leaks through the updates?
+Neural Architecture Search | You like automating network design. | Which search space is worth exploring? | How do we evaluate candidates cheaply?
+Syntax & Parsing | You like the structure hiding inside flat text. | Which grammar captures the ambiguity? | How do we parse noisy text?
+Semantic Role Labeling | You like who did what to whom. | Which roles are necessary for the task? | How do we handle implicit arguments?
+Information Extraction | You like turning documents into structured facts. | Which relation is actually asserted? | How do we resolve entities across documents?
+Text Generation | You like producing fluent, faithful prose. | How do we measure faithfulness? | Which decoding choice changes the meaning?
+Pretraining | You like learning general language ability from raw text. | What does the objective actually teach? | How does data quality change the model?
+Instruction Tuning | You like aligning a model to follow requests. | Which examples teach the behavior? | How do we avoid overfitting the style?
+In-Context Learning | You like models that adapt from the prompt alone. | Why does the model use the examples? | How sensitive is it to ordering?
+LLM Reasoning | You like eliciting multi-step problem solving. | Is the reasoning real or post hoc? | Which task actually requires it?
+Speech Recognition | You like language arriving as a signal. | Which acoustic cue is decisive? | How do we handle code-switching?
+Speech Synthesis | You like generating natural-sounding speech. | Which prosody makes it convincing? | How do we control identity and emotion?
+Speaker Recognition | You like identifying who is speaking. | How does the system handle spoofing? | What changes across channels?
+Audio Understanding | You like classifying events, scenes, and music. | Which temporal resolution matters? | How do we label rare sounds?
+Neural Machine Translation | You like end-to-end translation with learned models. | What does the model still mistranslate? | How do we handle long documents?
+Low-Resource Languages | You want a model to work where data is scarce. | Which transfer actually helps? | How do we evaluate a low-resource pair?
+Multilingual Models | You like one model that can speak many languages. | Where does interference hurt? | How do we balance language coverage?
+Translation Evaluation | You like the hard question of whether meaning survived. | Which metric correlates with human judgment? | How do we evaluate meaning, not form?
+Task-Oriented Dialogue | You like helping users complete a concrete goal. | How does the system track the goal? | What happens when the user changes their mind?
+Conversational Agents | You like coherent interaction over many turns. | How do we maintain context? | Where does the conversation derail?
+Tool-Augmented LLMs | You like models that do things, not just talk. | Which tool call is correct? | How do we recover from a failed call?
+Multi-Agent Language Systems | You like several agents coordinating on a task. | How do agents divide the work? | When does coordination make things worse?
+Object Detection | You want a model to tell you what is where. | Which objects are easy to miss? | How do we handle crowded scenes?
+Semantic Segmentation | You like labeling every pixel. | Which boundary is ambiguous? | How do we handle rare classes?
+Action Recognition | You like recognizing what people are doing. | Which temporal cue is decisive? | How do we generalize to new actors?
+Visual Question Answering | You like testing whether a model actually looks. | Does the model look at the right region? | What makes a question unanswerable?
+Structure from Motion | You like reconstructing a scene from a walk around it. | How stable is the reconstruction? | Which degeneracy breaks it?
+Stereo & Depth | You like recovering the third dimension. | Which matching cost is robust? | How do we handle textureless regions?
+Neural Radiance Fields | You like continuous scenes rendered from any angle. | How many views are enough? | What does the representation miss?
+Point Cloud Processing | You like learning on unordered 3D points. | Which permutation-invariant operation works? | How do we handle sparse scans?
+Video Understanding | You like events and temporal structure. | Which frame matters most? | How do we model long context?
+Visual Tracking | You like persistence: the same object across frames. | What happens after occlusion? | How do we recover from drift?
+Motion Capture | You like recovering human or object motion. | Which markers or cues are necessary? | How do we handle contact?
+Video Generation | You like temporally coherent synthetic video. | What makes motion plausible? | How do we keep identity stable?
+Real-Time Rendering | You like graphics fast enough to feel immediate. | Which approximation is invisible at frame rate? | Where does the budget go?
+Global Illumination | You like light that bounces. | Which indirect path matters most? | How do we denoise the estimate?
+Appearance Modeling | You like measuring and reproducing materials. | Which BRDF captures the look? | How do we fit it from photos?
+Differentiable Rendering | You like rendering inside a learning loop. | Which gradients are useful? | Where does the approximation mislead?
+Geometric Modeling | You like smooth, editable, manufacturable shapes. | Which representation keeps the shape editable? | How do we handle topology changes?
+Physics Simulation | You like cloth, fluids, and believable contact. | Which solver is stable at this time step? | What artifact betrays the approximation?
+Computer Animation | You like expressive, physical, controllable motion. | How do we make motion readable? | Which control gives the animator intent?
+Digital Fabrication | You like turning geometry into physical objects. | Which constraint does the printer impose? | How do we make the result robust?
+Imaging Systems | You like cameras as computational systems. | Which optical limit matters? | How does the sensor change the pipeline?
+High Dynamic Range | You care about the range of light a camera throws away. | How do we merge exposures without ghosts? | How should the display tone-map it?
+Image Restoration | You like removing noise, blur, and compression artifacts. | Which degradation model is realistic? | How do we avoid hallucinating detail?
+Computational Imaging | You like recovering images from indirect measurements. | What does the measurement encode? | Which inverse problem is stable?
+Imitation Learning | You like learning behavior by watching. | Which demonstrations cover the failures? | How do we handle compounding error?
+Reinforcement Learning for Robots | You like trial and error in the physical world. | How do we learn safely on hardware? | Which reward is actually learnable?
+Sim-to-Real Transfer | You like policies that survive the sim-to-real gap. | Which randomization matters? | What breaks on contact?
+Robot Foundation Models | You like general policies pretrained across robots. | Which data transfers across embodiments? | How do we evaluate a generalist?
+SLAM | You like mapping and localization at the same time. | Which loop closure is trustworthy? | How does the map stay consistent?
+Sensor Fusion | You like combining cameras, lidar, IMUs, and touch. | Which sensor is most reliable here? | How do we handle time alignment?
+Object Pose Estimation | You like position and orientation in 3D. | Which symmetry makes pose ambiguous? | How do we handle occlusion?
+Tactile Perception | You like understanding contact and material. | Which tactile feature predicts slip? | How do we transfer across sensors?
+Model Predictive Control | You like optimizing over a receding horizon. | Which horizon is long enough? | How do we handle model error?
+Motion Planning | You like collision-free paths through complex worlds. | Which planner is complete enough? | How do we replan when the world moves?
+Optimal Control | You like deriving the best control law. | Which cost captures the task? | How do we handle constraints?
+Learning-Based Control | You like learned models or policies inside the loop. | Where does learning break stability? | How do we certify the controller?
+Grasping | You like choosing stable contacts. | Which grasp survives perturbation? | How do we handle novel objects?
+Dexterous Manipulation | You like many fingers and rich touch. | Which contact mode is needed? | How do we control slip?
+Legged Locomotion | You like walking, running, and balancing. | Which gait is robust on this terrain? | How do we recover from a stumble?
+Aerial Robotics | You like flying vehicles and autonomy. | Which disturbance dominates? | How do we plan under wind?
+Multi-Robot Coordination | You like assigning tasks across a team. | How do robots avoid collisions? | What happens when communication drops?
+Swarm Robotics | You like emergence from simple local rules. | Which local rule scales? | How do we debug an emergent failure?
+Distributed Estimation | You like a team combining partial observations. | How do we fuse without a central node? | When does disagreement persist?
+Social Robotics | You want machines that behave legibly around people. | Which signal is legible to people? | How do we handle cultural variation?
+Teleoperation | You like remote control with latency and feedback. | Which feedback compensates for delay? | How do we share autonomy?
+Assistive Robotics | You like robots that help with daily tasks. | Which task is worth automating? | How do we keep the person in control?
+Symmetric Cryptography | You like the primitives everything else is built on. | Which attack model does this mode resist? | How do we avoid nonce reuse?
+Public-Key Cryptography | You like security that works between strangers. | Which hardness assumption is needed? | How do we manage keys safely?
+Zero-Knowledge Proofs | You like proving a statement without revealing why. | Which statement is actually proven? | How large is the proof?
+Post-Quantum Cryptography | You like schemes that survive quantum attacks. | Which quantum algorithm threatens this? | What is the cost of larger keys?
+Memory Safety | You like eliminating overflows and use-after-free. | Which boundary is violated? | How do we enforce it with low overhead?
+Malware Analysis | You like reverse engineering malicious code. | What does the sample actually do? | How do we evade its anti-analysis?
+Hardware Security | You like side channels and trusted execution. | Which leak reveals the secret? | How do we build a trustworthy root?
+Cloud Security | You like isolation and identity in shared infrastructure. | Which boundary is misconfigured? | How do we detect lateral movement?
+Vulnerability Discovery | You like finding flaws before attackers do. | Which input reaches the bug? | How do we prioritize the fix?
+Fuzzing | You like generating inputs that crash programs. | Which seed corpus matters? | How do we get past the parser?
+Program Analysis for Security | You like static and dynamic analysis for security properties. | Which property is violated? | Where does the analysis lose precision?
+Supply Chain Security | You like trusting dependencies and builds. | Which dependency is actually used? | How do we verify the artifact?
+Differential Privacy | You like quantifiable privacy loss. | What is the privacy budget? | How does composition change it?
+Anonymous Communication | You like hiding who talks to whom. | Which metadata still leaks? | How do we resist a global observer?
+Data Protection | You like consent, deletion, and data lifecycle. | What data must be kept? | How do we prove deletion?
+Location Privacy | You like protecting movement traces. | Which trace reveals identity? | How do we keep the service useful?
+Evasion & Poisoning | You like corrupting inputs or training data. | Which perturbation is realistic? | Does the model recover after retraining?
+Model Extraction | You like stealing behavior through queries. | How many queries are needed? | How do we detect the theft?
+Deepfake Detection | You like telling synthetic media from real. | Which artifact survives compression? | How do we generalize to new generators?
+LLM Security | You like prompt injection and jailbreaks. | Which instruction boundary fails? | How do we defend without breaking utility?
+Authentication | You like passwords, passkeys, and identity proof. | Which factor resists phishing? | Where does friction cause reuse?
+Phishing & Social Engineering | You like attacks on judgment. | Which cue do people trust? | How do we train without blaming?
+Security Education | You like teaching people to manage risk. | Which lesson changes behavior? | How do we measure it outside the quiz?
+Privacy Interfaces | You like making privacy choices usable. | Does the person understand the trade-off? | Which default protects them?
+User-Centered Design | You like starting from observed needs. | Whose need is being served? | Where does the design fail in context?
+Prototyping | You like making rough ideas tangible. | What is the cheapest useful prototype? | What does the prototype actually test?
+Input Techniques | You like pointing, typing, gesturing, and ergonomics. | Which input is fastest and least error-prone? | How does it work for motor impairment?
+Tangible Interaction | You like computing you can pick up. | Which physical affordance communicates the action? | How do we couple it to digital state?
+Assistive Technology | You like devices that restore or extend capability. | Which barrier does it remove? | How do we avoid stigma?
+Screen Readers & Audio | You like non-visual access to content. | Which structure is announced? | How do we handle complex layouts?
+Accessible Computing | You like mainstream systems that include disabled users. | Which standard applies? | Where does the implementation fall short?
+Aging & Technology | You like interfaces for changing senses and memory. | Which ability changes first? | How do we support without patronizing?
+Collaboration Tools | You like shared documents, meetings, and coordination. | What context does a shared document fail to carry? | Which feature changes the meeting?
+Online Communities | You like how groups form and moderate. | Which norm keeps the community healthy? | How do we handle bad actors?
+Crowdsourcing | You like organizing many people to do work. | How do we ensure quality? | Which incentive attracts the right crowd?
+Social Media Studies | You like measuring attention and interaction. | What does the platform measure? | Which effect is causal?
+Mobile Interaction | You like small screens and divided attention. | Which interaction survives interruption? | How does it work one-handed?
+Context Sensing | You like reading a situation from weak signals. | Which signal predicts context? | Where does inference fail?
+Wearable Interfaces | You like technology that stays with the body. | Which form factor is comfortable? | How do we manage battery and privacy?
+Smart Environments | You like buildings that notice and adjust. | Which automation is welcome? | How do we handle multiple occupants?
+Conversational Interfaces | You like dialogue that sets expectations. | When should the system admit uncertainty? | How do we recover from misunderstanding?
+AI-Assisted Work | You like tools that change professional practice. | Where does the model help most? | Which skill does it erode?
+Explainable Interfaces | You like legible model behavior at use time. | Which explanation is actionable? | How do we avoid false confidence?
+Human-AI Collaboration | You like dividing work between people and models. | Who has authority when they disagree? | How does the handoff work over time?
+CS Pedagogy | You like what actually helps students learn. | Which concept is the bottleneck? | Does the method transfer?
+Learning Analytics | You like using data to improve learning. | Which metric reflects learning? | How do we protect students?
+Educational Technology | You like tools that support teaching. | Which task does the tool improve? | How do we evaluate in a real classroom?
+Novice Programming | You like first-time programmers' barriers. | Which misconception is most common? | How do we give useful feedback?
+Numerical Linear Algebra | You like factorizations under simulation and learning. | Which factorization is stable here? | How does the condition number bite?
+Numerical PDEs | You like stable differential equation solvers. | Which discretization preserves the physics? | How do we handle stiffness?
+Scientific Machine Learning | You like networks that respect physical laws. | Which symmetry or conservation must hold? | Where does the learned model extrapolate badly?
+Uncertainty Quantification | You like saying how sure a simulation is. | Which source of uncertainty dominates? | How do we propagate it cheaply?
+Genomics | You like reading, assembling, and interpreting genomes. | Which variant is real? | How do we handle repeats?
+Protein Structure | You like predicting and designing molecular machines. | Which conformation matters? | How do we validate a design?
+Systems Biology | You like networks of molecules that explain a cell. | Which interaction is causal? | How do we fit a network from sparse data?
+Computational Ecology | You like populations, ecosystems, and biodiversity. | Which population model is identifiable? | How do we handle missing surveys?
+Neural Coding | You like how activity represents information. | Which code is readable by downstream neurons? | How do we account for noise?
+Brain Modeling | You like simulating circuits and brain dynamics. | Which scale is the right one? | What prediction can falsify the model?
+Connectomics | You like mapping the wiring diagram. | How do we trace a neuron reliably? | What does the connectome explain?
+Cognitive Modeling | You like computational accounts of mind. | Which behavior constrains the model? | Where does the model overfit?
+Quantum Algorithms | You like speedups from superposition and entanglement. | Which structure makes the speedup possible? | How do we verify the output?
+Quantum Error Correction | You like protecting fragile quantum states. | Which noise model is realistic? | What is the overhead per logical qubit?
+Quantum Hardware | You like building and controlling qubits. | Which decoherence channel dominates? | How do we scale the control stack?
+Quantum Information Theory | You like the limits of quantum communication. | What is the quantum capacity? | How does entanglement change the bound?
+Network Science | You like structure and dynamics of social networks. | Which process shapes the network? | What is the null model?
+Agent-Based Modeling | You like simulating societies from local rules. | Which rule produces the macro pattern? | How do we calibrate the agents?
+Digital Demography | You like measuring populations from digital traces. | Whose behavior is missing? | How do we correct for the platform?
+Computational History | You like large-scale analysis of archives. | Which archive is representative? | How do we handle OCR noise?
+Text Mining for Humanities | You like distant reading of corpora. | Which pattern is interpretable? | What does close reading add?
+Cultural Heritage Computing | You like digitizing and reconstructing culture. | Which detail must be preserved? | Who owns the digital object?
+Algorithmic Accountability | You like who answers when a system harms. | Which decision is contestable? | What evidence would count?
+AI Regulation | You like rules, standards, and audits. | Which risk tier applies? | How do we enforce without capture?
+Responsible AI | You like principles turned into practice. | Which process changes the outcome? | How do we measure responsibility?
+Ethics of Autonomous Systems | You like moral responsibility when machines act. | Who is responsible for the action? | Which decision should stay human?
+Algorithmic Fairness | You like formal criteria for just treatment. | Which criterion fits this context? | What does the criterion sacrifice?
+Bias Measurement | You like detecting skew in data and models. | Which subgroup is compared? | Is the bias in the data or the model?
+Equity in Computing | You like access, representation, and benefit. | Who is excluded from the pipeline? | Which intervention changes access?
+Computing for Development | You like technology under scarcity and local context. | Whose problem is being solved? | What happens after the pilot?
+Privacy Law | You like legal limits on personal data. | Which jurisdiction applies? | How do we operationalize consent?
+Platform Governance | You like how platforms set and enforce rules. | Who has a voice in the rules? | How do we audit enforcement?
+Content Moderation | You like deciding what speech stays up. | Which policy is being applied? | How do we handle appeals at scale?
+Intellectual Property | You like the boundary between reuse and ownership. | What counts as transformative use? | Who owns the model output?
+Sustainable Computing | You like reducing computing's energy and material cost. | Where is the carbon actually emitted? | Which efficiency gain is real?
+Climate Informatics | You want data to inform climate decisions. | Which uncertainty matters for policy? | How do we validate a climate model?
+Computing for Climate | You like optimizing energy, transport, and industry. | Where can software cut the most emissions? | Does the rebound effect erase the gain?
+Research Evaluation | You like metrics and peer review as measures. | What does the metric reward? | How do we compare across fields?
+Scholarly Communication | You like publishing and access economics. | Who can read the result? | What does peer review actually catch?
+Innovation Studies | You like the conditions that produce new ideas. | Which collaboration predicts impact? | How do we avoid hindsight bias?
+Reproducibility | You like why results fail to replicate. | Which artifact is missing? | How do we change incentives?
