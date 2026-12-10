@@ -8,12 +8,13 @@ The layout follows the AIRC site structure, restyled as a modern ash-monochrome 
 
 - `index.html` — homepage with About, News and Selected Publications
 - `about.html` — mission, vision, research focus, research culture
-- `team.html` — advisors, founders, senior research fellows, research assistants
+- `research.html` — research focus, research culture and opportunities
+- `team.html` — advisors, founders and mentors, research mentors, research assistants
 - `join.html` — open Research Assistant position and application pathway
 - `register.html` — account creation with email confirmation
 - `application.html` — research application form based on the supplied `app.pdf`
 
-Home, About, People, Join, Create Account and the application flow are linked. Research, publication, login/dashboard, legal and personal links remain `#` placeholders.
+Home, People, Research, Publications, Join, Create Account and the application flow are linked. Publication, login/dashboard, legal and personal links remain `#` placeholders.
 
 ## Recruitment flow
 
@@ -69,6 +70,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 ```
 index.html
 about.html
+research.html
 team.html
 join.html
 register.html
@@ -202,6 +204,7 @@ This folder is a Git repository. Tagged restore points:
 - `v59-founder-photos` — real Riasad and Tanvir portraits added; founder email links removed
 - `v60-mentor-headings` — "Founders" renamed to "Founders & Mentors" and "Senior Research Fellows" to "Senior Research Mentors"
 - `v61-advisor-uiu` — advisor titles now include ", UIU"
+- `v62-research-page` — About removed from the header; Research page added with the Research Focus content
 
 Useful commands:
 
