@@ -205,6 +205,7 @@ This folder is a Git repository. Tagged restore points:
 - `v60-mentor-headings` — "Founders" renamed to "Founders & Mentors" and "Senior Research Fellows" to "Senior Research Mentors"
 - `v61-advisor-uiu` — advisor titles now include ", UIU"
 - `v62-research-page` — About removed from the header; Research page added with the Research Focus content
+- `v63-silent-copy` — copied-status text removed permanently; the sheen and check badge confirm the copy silently
 
 Useful commands:
 
