@@ -207,6 +207,7 @@ This folder is a Git repository. Tagged restore points:
 - `v62-research-page` — About removed from the header; Research page added with the Research Focus content
 - `v63-silent-copy` — copied-status text removed permanently; the sheen and check badge confirm the copy silently
 - `v64-clean-tabs-footer` — tab titles shortened to "Page | AMIL"; About and Privacy Policy removed from the footer
+- `v65-remove-footer-contact` — Contact removed from the footer Get Involved list
 
 Useful commands:
 
