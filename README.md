@@ -212,6 +212,7 @@ This folder is a Git repository. Tagged restore points:
 - `v67-akib-advisor` — Akib Sadmanee added as the third advisor
 - `v68-remove-project-page` — Project Page link removed from The Denial Illusion cards
 - `v69-akib-title-short` — "Graduate Research Assistant" removed from Akib Sadmanee's card
+- `v70-habib-mentor` — Md. Ahashan Habib added as the first Senior Research Mentor
 
 Useful commands:
 
