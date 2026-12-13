@@ -219,6 +219,7 @@ This folder is a Git repository. Tagged restore points:
 - `v72-habib-photo-crop` — Habib photo recropped wider with his head centred in the circle
 - `v73-habib-portrait-final` — Habib portrait tightened, with his head centred slightly high in the circle
 - `v74-resources-page` — Resources page added with navigation and footer links
+- `v75-resources-em-dash` — em dash removed from the Resources writing-guide copy
 
 Useful commands:
 
