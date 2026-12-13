@@ -222,6 +222,7 @@ This folder is a Git repository. Tagged restore points:
 - `v75-resources-em-dash` — em dash removed from the Resources writing-guide copy
 - `v76-shuvo-mentor` — Md. Asaduzzaman Shuvo added as the second Senior Research Mentor
 - `v77-shuvo-role-format` — Shuvo role set to "Researcher & Data Annotator, Advanced AI Lab Limited"
+- `v78-habib-two-line-role` — Habib role split into two balanced lines
 
 Useful commands:
 
