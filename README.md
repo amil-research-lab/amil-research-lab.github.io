@@ -220,6 +220,7 @@ This folder is a Git repository. Tagged restore points:
 - `v73-habib-portrait-final` — Habib portrait tightened, with his head centred slightly high in the circle
 - `v74-resources-page` — Resources page added with navigation and footer links
 - `v75-resources-em-dash` — em dash removed from the Resources writing-guide copy
+- `v76-shuvo-mentor` — Md. Asaduzzaman Shuvo added as the second Senior Research Mentor
 
 Useful commands:
 
