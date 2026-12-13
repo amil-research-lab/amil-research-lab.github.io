@@ -215,6 +215,7 @@ This folder is a Git repository. Tagged restore points:
 - `v70-habib-mentor` — Md. Ahashan Habib added as the first Senior Research Mentor
 - `v71-habib-role-format` — Habib role set to "AI/ML Engineer, As-Sunnah Foundation"
 - `v72-habib-photo-crop` — Habib photo recropped wider with his head centred in the circle
+- `v73-habib-portrait-final` — Habib portrait tightened, with his head centred slightly high in the circle
 
 Useful commands:
 
