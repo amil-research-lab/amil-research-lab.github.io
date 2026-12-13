@@ -209,6 +209,7 @@ This folder is a Git repository. Tagged restore points:
 - `v64-clean-tabs-footer` — tab titles shortened to "Page | AMIL"; About and Privacy Policy removed from the footer
 - `v65-remove-footer-contact` — Contact removed from the footer Get Involved list
 - `v66-mobile-nav-toggle` — hamburger menu toggles open/closed, closes on outside click, Escape or link tap
+- `v67-akib-advisor` — Akib Sadmanee added as the third advisor
 
 Useful commands:
 
