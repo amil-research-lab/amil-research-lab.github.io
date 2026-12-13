@@ -214,6 +214,7 @@ This folder is a Git repository. Tagged restore points:
 - `v69-akib-title-short` — "Graduate Research Assistant" removed from Akib Sadmanee's card
 - `v70-habib-mentor` — Md. Ahashan Habib added as the first Senior Research Mentor
 - `v71-habib-role-format` — Habib role set to "AI/ML Engineer, As-Sunnah Foundation"
+- `v72-habib-photo-crop` — Habib photo recropped wider with his head centred in the circle
 
 Useful commands:
 
