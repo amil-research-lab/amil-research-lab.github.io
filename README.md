@@ -9,6 +9,7 @@ The layout follows the AIRC site structure, restyled as a modern ash-monochrome 
 - `index.html` — homepage with About, News and Selected Publications
 - `about.html` — mission, vision, research focus, research culture
 - `research.html` — research focus, research culture and opportunities
+- `resources.html` — research atlas, paper-writing guide and submission checklist
 - `team.html` — advisors, founders and mentors, research mentors, research assistants
 - `join.html` — open Research Assistant position and application pathway
 - `register.html` — account creation with email confirmation
@@ -71,6 +72,7 @@ No network connection is required. DaisyUI 4.12.10, the Tailwind browser runtime
 index.html
 about.html
 research.html
+resources.html
 team.html
 join.html
 register.html
@@ -216,6 +218,7 @@ This folder is a Git repository. Tagged restore points:
 - `v71-habib-role-format` — Habib role set to "AI/ML Engineer, As-Sunnah Foundation"
 - `v72-habib-photo-crop` — Habib photo recropped wider with his head centred in the circle
 - `v73-habib-portrait-final` — Habib portrait tightened, with his head centred slightly high in the circle
+- `v74-resources-page` — Resources page added with navigation and footer links
 
 Useful commands:
 

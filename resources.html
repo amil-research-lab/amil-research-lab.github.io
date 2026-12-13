@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#262626">
+
+    <title>Resources | AMIL</title>
+    <meta name="description"
+        content="Research guidance, scientific writing resources, and an interactive map of computer science for early-career researchers, curated by the Applied Machine Intelligence Lab (AMIL).">
+
+    <link rel="icon" type="image/png" sizes="512x512" href="./assets/images/favicon-circle.png">
+
+    <!-- DaisyUI and Tailwind CSS (vendored so the page works offline) -->
+    <link href="./assets/css/daisyui.css" rel="stylesheet">
+    <script src="./assets/js/tailwind.js"></script>
+
+    <!-- Shared AMIL stylesheet -->
+    <link rel="stylesheet" href="./assets/css/style.css?v=66">
+</head>
+
+<body class="overflow-x-hidden">
+
+    <!-- Header and navigation -->
+    <header class="site-header text-white">
+        <div class="amil-container header-shell">
+            <div class="navbar !min-h-[72px] !bg-transparent !border-0 !shadow-none px-0">
+
+                <div class="navbar-start">
+                    <a href="./index.html" class="site-brand" aria-label="AMIL home">
+                        <img src="./assets/images/logo-amil.png"
+                            alt="AMIL — Applied Machine Intelligence Lab" width="1673" height="455"
+                            class="h-10 w-auto sm:h-12">
+                    </a>
+                </div>
+
+                <!-- Desktop navigation -->
+                <nav class="navbar-end hidden lg:flex" aria-label="Main navigation">
+                    <ul class="menu menu-horizontal items-center gap-1">
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./team.html">People</a></li>
+                        <li><a href="./research.html">Research</a></li>
+                        <li><a href="./publications.html">Publications</a></li>
+                        <li><a href="./resources.html" aria-current="page">Resources</a></li>
+                        <li>
+                            <a href="./join.html" class="nav-cta ml-2">Join AMIL</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- Mobile navigation -->
+                <div class="navbar-end lg:hidden">
+                    <div class="dropdown dropdown-end">
+                        <button type="button" tabindex="0" class="btn btn-ghost text-white hover:bg-white/10"
+                            aria-label="Open navigation menu">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h16M4 18h16" />
+                            </svg>
+                        </button>
+
+                        <ul tabindex="0" class="menu dropdown-content nav-mobile-menu z-50">
+                            <li><a href="./index.html">Home</a></li>
+                            <li><a href="./team.html">People</a></li>
+                            <li><a href="./research.html">Research</a></li>
+                            <li><a href="./publications.html">Publications</a></li>
+                            <li><a href="./resources.html" aria-current="page">Resources</a></li>
+                            <li class="mt-2"><a href="./join.html" class="font-semibold">Join AMIL</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page introduction -->
+        <section class="amil-bg-light py-16 md:py-20">
+            <div class="amil-container">
+                <p class="eyebrow amil-text-primary mb-4">Resources</p>
+                <h1 class="max-w-4xl text-4xl font-bold leading-[1.1] tracking-[-0.035em] text-neutral-900 md:text-5xl">
+                    A Guide to Research and Writing
+                </h1>
+                <p class="mt-5 max-w-3xl leading-relaxed text-neutral-600">
+                    Practical guidance for exploring research directions, developing sound research judgment, and
+                    communicating scientific work with clarity and rigor.
+                </p>
+                <nav class="mt-7 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold" aria-label="On this page">
+                    <a href="#research-atlas" class="underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900">Explore the CS map</a>
+                    <a href="#writing-guide" class="underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900">Writing guide</a>
+                    <a href="#submission-checklist" class="underline decoration-neutral-300 underline-offset-4 hover:decoration-neutral-900">Submission checklist</a>
+                </nav>
+            </div>
+        </section>
+
+        <!-- The Map of Computer Science -->
+        <section id="research-atlas" class="amil-bg-surface py-16 md:py-20">
+            <div class="amil-container">
+                <div class="cta-panel px-6 py-9 md:px-10 md:py-11">
+                    <div class="grid items-center gap-9 lg:grid-cols-5 lg:gap-12">
+                        <div class="lg:col-span-3">
+                            <p class="eyebrow mb-4 text-white/60">Interactive Research Atlas</p>
+                            <h2 class="text-3xl font-bold text-white md:text-4xl">The Map of Computer Science</h2>
+                            <p class="mt-4 max-w-2xl leading-relaxed text-white/70">
+                                A visual starting point for understanding the research landscape. Explore how fields,
+                                subfields, and specialisms relate, and use the map to identify areas for further reading.
+                            </p>
+                            <div class="mt-7 flex flex-wrap gap-x-8 gap-y-4" aria-label="Map contents">
+                                <div>
+                                    <p class="text-2xl font-bold text-white">12</p>
+                                    <p class="text-sm text-white/60">Fields</p>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold text-white">67</p>
+                                    <p class="text-sm text-white/60">Subfields</p>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold text-white">263</p>
+                                    <p class="text-sm text-white/60">Specialisms</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="rounded-xl border border-white/15 bg-white/5 p-6 lg:col-span-2">
+                            <h3 class="text-lg font-bold text-white">How to use the map</h3>
+                            <ol class="mt-4 space-y-3 text-sm leading-relaxed text-white/70">
+                                <li class="flex gap-3"><span class="font-semibold text-white">01</span><span>Begin with a broad field and zoom into its subfields.</span></li>
+                                <li class="flex gap-3"><span class="font-semibold text-white">02</span><span>Open a region for a short note and connected areas.</span></li>
+                                <li class="flex gap-3"><span class="font-semibold text-white">03</span><span>Search by name or browse the index to find a specialism.</span></li>
+                            </ol>
+                            <a href="https://alvi-uiu.github.io/The-Map-of-CS/" target="_blank" rel="noopener noreferrer"
+                                class="btn mt-6 w-full border-white bg-white font-semibold !text-[#171717] hover:!border-neutral-200 hover:!bg-neutral-200">
+                                Open the Interactive Map
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5h5v5M10 14 19 5M19 13v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5" />
+                                </svg>
+                                <span class="sr-only">(opens in a new tab)</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practical writing guide -->
+        <section id="writing-guide" class="amil-bg-light py-16 md:py-20">
+            <div class="amil-container">
+                <div class="mb-10 max-w-3xl">
+                    <p class="eyebrow amil-text-primary mb-3">From Idea to Manuscript</p>
+                    <h2 class="text-3xl font-bold text-neutral-900 md:text-4xl">A Practical Approach to Paper Writing</h2>
+                    <p class="mt-4 leading-relaxed text-neutral-600">
+                        Treat writing as part of the research process. Begin with a defensible contribution, design
+                        evidence to test it, and revise the presentation until each part supports the same narrative.
+                    </p>
+                </div>
+
+                <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                    <article class="amil-card p-6">
+                        <p class="eyebrow amil-text-primary mb-4">01 · Frame</p>
+                        <h3 class="font-bold">Define the contribution</h3>
+                        <p class="mt-3 text-sm leading-relaxed text-neutral-600">
+                            State the problem, why it matters, and one to three specific claims that your evidence can
+                            defend. Keep the scope narrow enough to support every claim.
+                        </p>
+                    </article>
+
+                    <article class="amil-card p-6">
+                        <p class="eyebrow amil-text-primary mb-4">02 · Position</p>
+                        <h3 class="font-bold">Read as an author</h3>
+                        <p class="mt-3 text-sm leading-relaxed text-neutral-600">
+                            Study how strong papers allocate space and build arguments. Organize related work by themes,
+                            explain contrasts, and identify appropriate baselines rather than listing papers.
+                        </p>
+                    </article>
+
+                    <article class="amil-card p-6">
+                        <p class="eyebrow amil-text-primary mb-4">03 · Outline</p>
+                        <h3 class="font-bold">Plan before writing prose</h3>
+                        <p class="mt-3 text-sm leading-relaxed text-neutral-600">
+                            Sketch the sections, key figures, and logical sequence first. Use consistent terminology and
+                            introduce only the background and notation needed to understand the contribution.
+                        </p>
+                    </article>
+
+                    <article class="amil-card p-6">
+                        <p class="eyebrow amil-text-primary mb-4">04 · Explain</p>
+                        <h3 class="font-bold">Make the method reproducible</h3>
+                        <p class="mt-3 text-sm leading-relaxed text-neutral-600">
+                            Present the approach top down in clear components. Define symbols before use, connect
+                            explanations to figures or equations, and include the details needed to reconstruct the method.
+                        </p>
+                    </article>
+
+                    <article class="amil-card p-6">
+                        <p class="eyebrow amil-text-primary mb-4">05 · Evaluate</p>
+                        <h3 class="font-bold">Test the claims fairly</h3>
+                        <p class="mt-3 text-sm leading-relaxed text-neutral-600">
+                            Justify datasets, metrics, and baselines. Use controlled comparisons and ablations, report
+                            variability where appropriate, and examine failures, limitations, and alternative explanations.
+                        </p>
+                    </article>
+
+                    <article class="amil-card p-6">
+                        <p class="eyebrow amil-text-primary mb-4">06 · Communicate</p>
+                        <h3 class="font-bold">Let evidence lead</h3>
+                        <p class="mt-3 text-sm leading-relaxed text-neutral-600">
+                            Give each table or figure a clear purpose and an informative caption. Report precise results,
+                            avoid overclaiming, and explain what the evidence establishes—and what it does not.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Submission checklist -->
+        <section id="submission-checklist" class="amil-bg-surface py-16 md:py-20">
+            <div class="amil-container">
+                <div class="grid gap-10 lg:grid-cols-3 lg:gap-12">
+                    <div class="lg:col-span-1">
+                        <p class="eyebrow amil-text-primary mb-3">Final Review</p>
+                        <h2 class="text-3xl font-bold text-neutral-900 md:text-4xl">Before You Submit</h2>
+                        <p class="mt-4 leading-relaxed text-neutral-600">
+                            Use this short review after completing the manuscript. Always follow the current instructions
+                            of your target venue, especially for formatting, anonymity, and supplementary material.
+                        </p>
+                    </div>
+
+                    <div class="rounded-xl border border-neutral-200 bg-white p-6 shadow-sm md:p-8 lg:col-span-2">
+                        <ul class="grid gap-x-8 gap-y-5 sm:grid-cols-2">
+                            <li class="flex gap-3 text-sm leading-relaxed text-neutral-700">
+                                <svg class="mt-0.5 h-5 w-5 shrink-0 text-neutral-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12 4 4L19 6" /></svg>
+                                <span>The title and abstract identify the problem, approach, principal result, and significance.</span>
+                            </li>
+                            <li class="flex gap-3 text-sm leading-relaxed text-neutral-700">
+                                <svg class="mt-0.5 h-5 w-5 shrink-0 text-neutral-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12 4 4L19 6" /></svg>
+                                <span>Every stated contribution is specific, novel in context, and supported by evidence.</span>
+                            </li>
+                            <li class="flex gap-3 text-sm leading-relaxed text-neutral-700">
+                                <svg class="mt-0.5 h-5 w-5 shrink-0 text-neutral-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12 4 4L19 6" /></svg>
+                                <span>Terminology, abbreviations, and mathematical symbols are consistent and defined before use.</span>
+                            </li>
+                            <li class="flex gap-3 text-sm leading-relaxed text-neutral-700">
+                                <svg class="mt-0.5 h-5 w-5 shrink-0 text-neutral-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12 4 4L19 6" /></svg>
+                                <span>Datasets, metrics, baselines, implementation details, and evaluation choices are justified.</span>
+                            </li>
+                            <li class="flex gap-3 text-sm leading-relaxed text-neutral-700">
+                                <svg class="mt-0.5 h-5 w-5 shrink-0 text-neutral-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12 4 4L19 6" /></svg>
+                                <span>Ablations, uncertainty, negative results, and limitations are addressed where appropriate.</span>
+                            </li>
+                            <li class="flex gap-3 text-sm leading-relaxed text-neutral-700">
+                                <svg class="mt-0.5 h-5 w-5 shrink-0 text-neutral-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12 4 4L19 6" /></svg>
+                                <span>Figures and tables are readable, referenced in the text, and understandable from their captions.</span>
+                            </li>
+                            <li class="flex gap-3 text-sm leading-relaxed text-neutral-700">
+                                <svg class="mt-0.5 h-5 w-5 shrink-0 text-neutral-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12 4 4L19 6" /></svg>
+                                <span>Every citation has been manually verified, including its title, authors, venue, and year.</span>
+                            </li>
+                            <li class="flex gap-3 text-sm leading-relaxed text-neutral-700">
+                                <svg class="mt-0.5 h-5 w-5 shrink-0 text-neutral-900" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m5 12 4 4L19 6" /></svg>
+                                <span>The final PDF meets venue requirements and has been reviewed by a reader outside the project.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="amil-bg-primary py-12 text-white">
+            <div class="amil-container">
+                <div class="flex flex-col items-center justify-between gap-7 lg:flex-row">
+                    <div class="flex items-center gap-5">
+                        <img src="./assets/images/logo-mark.png" alt="AMIL emblem" width="432" height="432" class="h-14 w-14 object-contain">
+                        <div>
+                            <h2 class="text-xl font-bold text-white">Contact AMIL</h2>
+                            <p class="mt-1 text-white/75">Applied Machine Intelligence Lab</p>
+                            <p class="text-sm text-white/50">Independent Research Lab</p>
+                        </div>
+                    </div>
+
+                    <div class="flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row">
+                        <a href="mailto:ami.lab.research@gmail.com"
+                            class="contact-email rounded-lg border border-white/40 px-5 py-3 text-white hover:bg-white/10 hover:!text-white">
+                            ami.lab.research@gmail.com
+                            <span class="copy-check" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"
+                                    stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4.5 12.5 9.5 17.5 19.5 6.5"></path>
+                                </svg>
+                            </span>
+                        </a>
+                        <button id="copyEmailButton" type="button"
+                            class="btn border-white bg-white !text-[#171717] hover:border-neutral-200 hover:bg-neutral-200">
+                            Copy Email
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="amil-footer">
+        <div class="amil-container">
+            <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+                <div class="col-span-2">
+                    <h2 class="text-xl font-bold text-white">Applied Machine Intelligence Lab</h2>
+                    <p class="mt-3 max-w-md text-sm leading-relaxed text-neutral-400">
+                        An independent research lab advancing machine intelligence through scientific
+                        exploration and collaborative research.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="mb-4 font-semibold text-white">Explore</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="./team.html">People</a></li>
+                        <li><a href="./research.html">Research</a></li>
+                        <li><a href="./publications.html">Publications</a></li>
+                        <li><a href="./resources.html">Resources</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="mb-4 font-semibold text-white">Get Involved</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="./join.html">Join AMIL</a></li>
+                        <li><a href="./register.html">Create Account</a></li>
+                        <li><a href="#">Applicant Login</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="mt-10 border-t border-white/10 pt-6 text-center">
+                <p class="text-sm text-neutral-400">
+                    &copy; <span id="currentYear"></span> Applied Machine Intelligence Lab. All rights
+                    reserved.
+                </p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="./assets/js/main.js?v=66" defer></script>
+
+</body>
+
+</html>
