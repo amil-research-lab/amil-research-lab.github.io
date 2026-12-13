@@ -362,6 +362,10 @@ p {
     font-weight: 400;
 }
 
+.site-header .dropdown.is-open .nav-mobile-menu {
+    display: block;
+}
+
 .site-header .nav-mobile-menu li > a:hover {
     background: var(--amil-surface-muted);
     color: var(--amil-primary);
