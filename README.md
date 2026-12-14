@@ -225,6 +225,7 @@ This folder is a Git repository. Tagged restore points:
 - `v78-habib-two-line-role` — Habib role split into two balanced lines
 - `v79-rename-researchers` — People section "Research Assistants" renamed to "Researchers"
 - `v80-habib-homepage-link` — Habib name now links to his personal homepage
+- `v81-mentor-homepage-links` — Habib and Shuvo homepage links moved below their roles in the founder-card format
 
 Useful commands:
 
