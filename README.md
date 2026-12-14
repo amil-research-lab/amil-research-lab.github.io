@@ -226,6 +226,7 @@ This folder is a Git repository. Tagged restore points:
 - `v79-rename-researchers` — People section "Research Assistants" renamed to "Researchers"
 - `v80-habib-homepage-link` — Habib name now links to his personal homepage
 - `v81-mentor-homepage-links` — Habib and Shuvo homepage links moved below their roles in the founder-card format
+- `v82-rasel-researcher` — Md. Rasel Ali added as the first researcher
 
 Useful commands:
 
