@@ -224,6 +224,7 @@ This folder is a Git repository. Tagged restore points:
 - `v77-shuvo-role-format` — Shuvo role set to "Researcher & Data Annotator, Advanced AI Lab Limited"
 - `v78-habib-two-line-role` — Habib role split into two balanced lines
 - `v79-rename-researchers` — People section "Research Assistants" renamed to "Researchers"
+- `v80-habib-homepage-link` — Habib name now links to his personal homepage
 
 Useful commands:
 
